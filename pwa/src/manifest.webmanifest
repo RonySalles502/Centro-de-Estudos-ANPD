@@ -1,0 +1,12 @@
+{
+  "name": "Centro de Estudos — ANPD",
+  "short_name": "Estudos ANPD",
+  "description": "Centro local de estudos para o concurso da ANPD.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1a26",
+  "theme_color": "#1e3a5f",
+  "icons": [{ "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
