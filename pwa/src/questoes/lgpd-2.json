@@ -1,0 +1,322 @@
+[
+ {
+  "id": "LGPD-0021",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "A confirmação de existência de tratamento ou o acesso a dados pessoais pode ser fornecido por meio de declaração clara e completa, que indique a origem dos dados, a inexistência de registro, os critérios utilizados e a finalidade do tratamento, no prazo de até 15 dias contado do requerimento do titular.",
+  "gabarito": "C",
+  "explicacao": "O inciso II do art. 19 prevê a declaração completa no prazo de até 15 dias, ressalvados os segredos comercial e industrial.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 19, II",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0022",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "A portabilidade dos dados pessoais abrange inclusive os dados que já tenham sido anonimizados pelo controlador.",
+  "gabarito": "E",
+  "explicacao": "O § 7º do art. 18 exclui da portabilidade os dados já anonimizados pelo controlador.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 18, § 7º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0023",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "O requerimento do titular para o exercício dos direitos previstos no art. 18 da LGPD será atendido sem custos para o titular, nos prazos e nos termos previstos em regulamento.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do § 5º do art. 18: gratuidade do atendimento, com prazos e termos fixados em regulamento.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 18, § 5º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0024",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "O titular tem direito a solicitar a revisão de decisões tomadas unicamente com base em tratamento automatizado de dados pessoais que afetem seus interesses, incluídas as destinadas a definir seu perfil de crédito.",
+  "gabarito": "C",
+  "explicacao": "O caput do art. 20 assegura a revisão e inclui expressamente as decisões que definem o perfil de crédito.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 20, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0025",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "Se o controlador deixar de informar os critérios da decisão automatizada com base em segredo comercial e industrial, a autoridade nacional poderá realizar auditoria para verificação de aspectos discriminatórios no tratamento automatizado.",
+  "gabarito": "C",
+  "explicacao": "O § 2º do art. 20 autoriza essa auditoria pela autoridade nacional.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 20, § 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0026",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "Requerida pelo titular em formato simplificado, a confirmação de existência de tratamento deve ser fornecida no prazo de até 15 dias.",
+  "gabarito": "E",
+  "explicacao": "No formato simplificado, a providência é imediata. O prazo de até 15 dias aplica-se à declaração clara e completa (inciso II).",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 19, I",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0027",
+  "tipo": "CE",
+  "topico": "LGPD-06",
+  "enunciado": "O titular tem direito à eliminação dos dados pessoais tratados com o seu consentimento, sem nenhuma exceção.",
+  "gabarito": "E",
+  "explicacao": "O inciso VI ressalva as hipóteses de conservação do art. 16.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 18, VI",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0028",
+  "tipo": "CE",
+  "topico": "LGPD-07",
+  "enunciado": "As pessoas jurídicas de direito público referidas na Lei de Acesso à Informação devem indicar encarregado quando realizarem operações de tratamento de dados pessoais.",
+  "gabarito": "C",
+  "explicacao": "O inciso III do art. 23 impõe a indicação de encarregado ao poder público.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 23, III",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0029",
+  "tipo": "CE",
+  "topico": "LGPD-07",
+  "enunciado": "Os serviços notariais e de registro exercidos em caráter privado, por delegação do Poder Público, terão o mesmo tratamento dispensado às pessoas jurídicas de direito público referidas no caput do art. 23 da LGPD.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do § 4º do art. 23.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 23, § 4º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0030",
+  "tipo": "CE",
+  "topico": "LGPD-07",
+  "enunciado": "É vedado ao Poder Público transferir a entidades privadas dados pessoais constantes de bases de dados a que tenha acesso, sem nenhuma exceção.",
+  "gabarito": "E",
+  "explicacao": "A vedação comporta exceções, como a execução descentralizada de atividade pública, a previsão legal ou o respaldo em contratos e convênios, e a prevenção de fraudes.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 26, § 1º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0031",
+  "tipo": "CE",
+  "topico": "LGPD-07",
+  "enunciado": "Os contratos e convênios que respaldam a transferência de dados pessoais do Poder Público a entidades privadas deverão ser comunicados à autoridade nacional.",
+  "gabarito": "C",
+  "explicacao": "O § 2º do art. 26 exige a comunicação desses instrumentos à autoridade nacional.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 26, § 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0032",
+  "tipo": "CE",
+  "topico": "LGPD-07",
+  "enunciado": "Os prazos e procedimentos para o exercício dos direitos do titular perante o Poder Público seguem exclusivamente a LGPD, afastada a aplicação da Lei do Habeas Data e da Lei de Acesso à Informação.",
+  "gabarito": "E",
+  "explicacao": "O § 3º do art. 23 remete à legislação específica, em especial a Lei do Habeas Data, a Lei nº 9.784/1999 e a Lei de Acesso à Informação.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 23, § 3º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0033",
+  "tipo": "CE",
+  "topico": "LGPD-08",
+  "enunciado": "Cláusulas-padrão contratuais e normas corporativas globais são formas pelas quais o controlador pode oferecer e comprovar garantias para viabilizar a transferência internacional de dados pessoais.",
+  "gabarito": "C",
+  "explicacao": "As alíneas b e c do inciso II do art. 33 preveem essas duas formas de garantia.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 33, II, b e c",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0034",
+  "tipo": "CE",
+  "topico": "LGPD-08",
+  "enunciado": "Para autorizar a transferência internacional de dados com base no consentimento, basta o consentimento genérico do titular dado no momento da coleta.",
+  "gabarito": "E",
+  "explicacao": "Exige-se consentimento específico e em destaque, com informação prévia sobre o caráter internacional da operação.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 33, VIII",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0035",
+  "tipo": "CE",
+  "topico": "LGPD-08",
+  "enunciado": "O nível de proteção de dados de país estrangeiro, para fins de transferência internacional, é avaliado pelo Ministério das Relações Exteriores.",
+  "gabarito": "E",
+  "explicacao": "A avaliação cabe à autoridade nacional.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 34, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0036",
+  "tipo": "CE",
+  "topico": "LGPD-08",
+  "enunciado": "A transferência internacional de dados pessoais é permitida quando a autoridade nacional a autorizar.",
+  "gabarito": "C",
+  "explicacao": "A autorização da autoridade nacional é uma das hipóteses do art. 33.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 33, V",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0037",
+  "tipo": "CE",
+  "topico": "LGPD-09",
+  "enunciado": "O operador deverá realizar o tratamento segundo as instruções fornecidas pelo controlador, que verificará a observância das próprias instruções e das normas sobre a matéria.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do art. 39.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 39",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0038",
+  "tipo": "CE",
+  "topico": "LGPD-09",
+  "enunciado": "O controlador e o operador só estão obrigados a manter registro das operações de tratamento quando estas se basearem no legítimo interesse.",
+  "gabarito": "E",
+  "explicacao": "O dever de registro alcança as operações em geral; o legítimo interesse é mencionado como caso em que o registro se impõe especialmente, não exclusivamente.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 37",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0039",
+  "tipo": "CE",
+  "topico": "LGPD-09",
+  "enunciado": "A autoridade nacional poderá estabelecer hipóteses de dispensa da necessidade de indicação do encarregado, conforme a natureza e o porte da entidade ou o volume de operações de tratamento.",
+  "gabarito": "C",
+  "explicacao": "O § 3º do art. 41 autoriza essas normas complementares, inclusive sobre dispensa.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 41, § 3º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0040",
+  "tipo": "CE",
+  "topico": "LGPD-09",
+  "enunciado": "A autoridade nacional poderá determinar ao operador que elabore relatório de impacto à proteção de dados pessoais referente às operações de tratamento.",
+  "gabarito": "E",
+  "explicacao": "O art. 38 dirige a determinação ao controlador, não ao operador.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 38, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ }
+]
