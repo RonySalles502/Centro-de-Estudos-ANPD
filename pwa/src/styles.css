@@ -399,3 +399,20 @@ ul.clean li { margin-bottom: 5px; }
 .erro { color: #b91c1c; font-weight: 600; }
 .fundamento { font-size: .9rem; }
 label.btn input[type=file] { display: none; }
+/* ANPD — identidade azul (sobrepõe a paleta herdada) */
+:root { --brass: #1d4ed8; --brass-bright: #1e40af; --sidebar-top: #0f2440; --sidebar-bottom: #1e3a5f; }
+html[data-theme="dark"] { --paper: #0d1622; --paper-deep: #08101a; --surface: #122033; --surface-raised: #17293f; --surface-soft: #1b304a;
+  --line: #34506f; --line-soft: #263d57; --brass: #60a5fa; --brass-bright: #93c5fd; --sidebar-top: #08162a; --sidebar-bottom: #13294a; }
+.tabs button.on { color: #1e3a5f; box-shadow: 0 5px 14px rgba(15,36,64,.2); }
+.agenda label { display: flex; align-items: center; gap: .6rem; cursor: pointer; }
+.agenda input[type=checkbox] { width: 1.15rem; height: 1.15rem; flex: 0 0 auto; padding: 0; accent-color: var(--brass); }
+.btn.active { outline: 2px solid var(--brass); }
+.card > .btn.sm { margin: .2rem 0 .8rem; }
+@media (max-width: 720px) {
+  .card table.diag-table { min-width: 0; }
+  .diag-table thead { display: none; }
+  .diag-table tr { display: grid; grid-template-columns: auto 1fr; gap: .2rem .6rem; padding: .7rem 0; border-bottom: 1px solid var(--line-soft); }
+  .diag-table td { border: 0; padding: 0; }
+  .diag-table td:nth-child(3) { grid-column: 1 / -1; }
+  .diag-table td:nth-child(4)::before { content: "Prioridade "; color: var(--ink-muted); }
+}
