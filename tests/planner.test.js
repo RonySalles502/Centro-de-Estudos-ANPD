@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { BLOCOS_F0, fase, simular, triagem, gerarSemana } from '../pwa/src/js/planner.js';
 import { expandirUnidades } from '../pwa/src/js/leitura.js';
 
-const concurso = { oficial: false, data_prova: '2027-04-18', ritmo: { palavras_por_minuto: 10, fatores_revisao: [2, 4, 5] }, disciplinas: [{ codigo: 'X', peso: 1 }] };
+const concurso = { oficial: false, data_prova: '2027-04-18', ritmo: { palavras_por_minuto: 10, fatores_revisao: [2, 4, 5], fator_releitura: 2 }, disciplinas: [{ codigo: 'X', peso: 1 }] };
 // Ritmo 10 palavras/min: palavras = minutos × 10.
 const leituras = [{ id: 'n', sigla: 'N', url: 'https://x/n.htm', artigos: [
   { art: '1', palavras: 400 }, { art: '2', palavras: 500 }, { art: '3', palavras: 300 }, { art: '4', palavras: 200 },
@@ -69,4 +69,16 @@ test('gerarSemana: só dias a partir de hoje, ids únicos e recusa fase não imp
   assert.ok(s.blocos.filter(b => b.tipo === 'QUESTOES').every(b => b.topico === 'A'));
   assert.equal(new Set(s.blocos.map(b => b.id)).size, s.blocos.length);
   assert.throws(() => gerarSemana({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, semanaInicio: '2027-03-08', topicosComQuestoes: new Set() }), /F2/);
+});
+
+test('esgotada a primeira leitura, a teoria faz segunda leitura por prioridade, mais rápida', () => {
+  const cR = { ...concurso, ritmo: { ...concurso.ritmo, fator_releitura: 2 } };
+  const todos = Object.fromEntries(['n:1', 'n:2', 'n:3', 'n:4', 'n:5', 'n:6'].map(id => [id, '2026-01-01']));
+  const estado = { ...vazio(), lidos: todos, revisoesFeitas: { '2026-01-01': [0, 1, 2] } };
+  const s = simular({ concurso: cR, programa, estado, unidadesPorTopico: unidades, inicio: '2026-12-12', ate: '2026-12-12', topicosComQuestoes: new Set() });
+  const t = s.blocos.find(b => b.tipo === 'TEORIA');
+  // A tem prioridade maior: 40+50+30+20 = 140 min ÷ 2 = 70 min; n:5 (150 ÷ 2 = 75) não cabe nos 30 restantes
+  assert.deepEqual(t.unidades, []);
+  assert.deepEqual(t.releituras, ['n:1', 'n:2', 'n:3', 'n:4']);
+  assert.deepEqual(Object.keys(s.releituras).sort(), ['n:1', 'n:2', 'n:3', 'n:4']);
 });

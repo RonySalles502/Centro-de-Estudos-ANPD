@@ -22,6 +22,7 @@ export function validarConcurso(c) {
   const ri = c.ritmo || {};
   if (!pos(ri.palavras_por_minuto)) e.push('ritmo.palavras_por_minuto inválido');
   if (!Array.isArray(ri.fatores_revisao) || ri.fatores_revisao.length !== 3 || !ri.fatores_revisao.every(pos)) e.push('ritmo.fatores_revisao inválido');
+  if (!pos(ri.fator_releitura)) e.push('ritmo.fator_releitura inválido');
   if (!Array.isArray(c.disciplinas) || !c.disciplinas.length) e.push('disciplinas ausentes');
   const vistos = new Set();
   for (const d of c.disciplinas || []) {

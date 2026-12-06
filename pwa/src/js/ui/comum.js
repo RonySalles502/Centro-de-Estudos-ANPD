@@ -11,9 +11,9 @@ const fmtMin = m => (m < 1 ? '<1' : String(Math.round(m)));
 export function semanaAtual(ctx, forcar = false) {
   const hoje = hojeLocal();
   const inicio = inicioSemana(hoje);
-  if (!forcar && ctx.estado.plano?.semana === inicio && ctx.estado.plano?.versao === 2) return ctx.estado.plano;
+  if (!forcar && ctx.estado.plano?.semana === inicio && ctx.estado.plano?.versao === 3) return ctx.estado.plano;
   ctx.estado.plano = {
-    versao: 2,
+    versao: 3,
     ...gerarSemana({ concurso: ctx.dados.concurso, programa: ctx.dados.programa, estado: ctx.estado, unidadesPorTopico: ctx.unidades,
       semanaInicio: inicio, hoje, topicosComQuestoes: new Set(questoesAtivas(ctx).map(q => q.topico)) })
   };
@@ -46,6 +46,10 @@ export function conteudoBloco(ctx, b) {
     if (b.tipo === 'REVISAO') partes.push(el('p', { class: 'sub' }, b.revisoes?.length ? 'Lei seca (próximos artigos)' : 'Sem revisão vencida — lei seca (próximos artigos)'));
     partes.push(listaUnidades(ctx, b.unidades));
   }
+  if ((b.releituras || []).length) {
+    partes.push(el('p', { class: 'sub' }, `Segunda leitura (${ctx.dados.concurso.ritmo.fator_releitura}× mais rápida), por prioridade`));
+    partes.push(listaUnidades(ctx, b.releituras, ctx.dados.concurso.ritmo.fator_releitura));
+  }
   if (b.tipo === 'QUESTOES') partes.push(el('p', { class: 'sub' }, b.topico ? nomeTopico(ctx, b.topico) : 'Sessão geral'));
   if (!partes.length) partes.push(el('p', { class: 'sub' }, 'Sem conteúdo pendente para este bloco.'));
   return partes;
@@ -57,6 +61,10 @@ export async function marcarBloco(ctx, bloco, feito) {
   for (const id of bloco.unidades || []) {
     if (feito) { if (!s.lidos[id]) s.lidos[id] = bloco.data; }
     else if (s.lidos[id] === bloco.data) delete s.lidos[id];
+  }
+  for (const id of bloco.releituras || []) {
+    if (feito) { if (!s.releituras[id]) s.releituras[id] = bloco.data; }
+    else if (s.releituras[id] === bloco.data) delete s.releituras[id];
   }
   for (const r of bloco.revisoes || []) {
     const lista = new Set(s.revisoesFeitas[r.dataRef] || []);

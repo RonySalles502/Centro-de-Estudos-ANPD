@@ -24,15 +24,21 @@ const minutosRevisao = (r, indice, ritmo, fatores) =>
 
 // Simula a execução do plano dia a dia, de `inicio` a `ate`, a partir do estado real.
 export function simular({ concurso, programa, estado, unidadesPorTopico, inicio, ate, topicosComQuestoes }) {
-  const { palavras_por_minuto: ritmo, fatores_revisao: fatores } = concurso.ritmo;
+  const { palavras_por_minuto: ritmo, fatores_revisao: fatores, fator_releitura: fatorReleitura } = concurso.ritmo;
   const indice = indiceUnidades(unidadesPorTopico);
   const lidos = { ...(estado.lidos || {}) };
+  const releituras = { ...(estado.releituras || {}) };
   const feitas = Object.fromEntries(Object.entries(estado.revisoesFeitas || {}).map(([k, v]) => [k, [...v]]));
   const ranking = ranquear(programa, concurso, estado);
   const existentes = new Set(programa.topicos.map(t => t.id));
   const manuais = (estado.incluidosManualmente || []).filter(id => existentes.has(id));
   const ordem = [...manuais, ...ranking.map(r => r.id).filter(id => !manuais.includes(id))];
   const fila = ordem.flatMap(id => (unidadesPorTopico.get(id) || []).filter(u => !lidos[u.id]));
+  // Segunda leitura: quando a primeira acaba, os tópicos voltam em ordem de prioridade (lacuna medida nas questões),
+  // lidos `fator_releitura` vezes mais rápido e sem gerar novas revisões espaçadas.
+  const ordemReleitura = ranking.map(r => r.id);
+  const filaReleitura = ordemReleitura.flatMap(id => (unidadesPorTopico.get(id) || []).filter(u => !releituras[u.id]));
+  let ir = 0;
   const comQuestoes = ranking.map(r => r.id).filter(id => topicosComQuestoes.has(id));
   let i = 0, iq = 0;
 
@@ -46,17 +52,36 @@ export function simular({ concurso, programa, estado, unidadesPorTopico, inicio,
     }
     return out;
   };
+  const pegarReleitura = (limite, forcar) => {
+    const out = []; let t = 0;
+    while (ir < filaReleitura.length) {
+      const u = filaReleitura[ir];
+      if (releituras[u.id]) { ir++; continue; }
+      const m = u.minutos / fatorReleitura;
+      if (t + m > limite && !(forcar && out.length === 0)) break;
+      out.push(u); t += m; ir++;
+    }
+    return { out, t };
+  };
+  // Primeira leitura e, esgotada a fila, segunda leitura no tempo restante.
+  const preencher = (b, limite, forcar, d) => {
+    const novas = pegar(limite, forcar);
+    novas.forEach(u => { lidos[u.id] = d; });
+    b.unidades = novas.map(u => u.id);
+    const usado = novas.reduce((s, u) => s + u.minutos, 0);
+    if (i >= fila.length && limite - usado > 0) {
+      const { out } = pegarReleitura(limite - usado, forcar && novas.length === 0);
+      out.forEach(u => { releituras[u.id] = d; });
+      b.releituras = out.map(u => u.id);
+    }
+  };
 
   const blocos = [];
   for (let d = inicio; d <= ate; d = addDays(d, 1)) {
     const modelo = ehFimDeSemana(d) ? BLOCOS_F0.fimSemana : BLOCOS_F0.util;
     modelo.forEach((m, k) => {
-      const b = { id: `${d}-${k}`, data: d, tipo: m.tipo, min: m.min, topico: null, unidades: [], revisoes: [] };
-      if (m.tipo === 'TEORIA') {
-        const novas = pegar(m.min, true);
-        novas.forEach(u => { lidos[u.id] = d; });
-        b.unidades = novas.map(u => u.id);
-      }
+      const b = { id: `${d}-${k}`, data: d, tipo: m.tipo, min: m.min, topico: null, unidades: [], releituras: [], revisoes: [] };
+      if (m.tipo === 'TEORIA') preencher(b, m.min, true, d);
       if (m.tipo === 'QUESTOES' && comQuestoes.length) b.topico = comQuestoes[iq++ % comQuestoes.length];
       if (m.tipo === 'REVISAO') {
         let resto = m.min;
@@ -68,17 +93,13 @@ export function simular({ concurso, programa, estado, unidadesPorTopico, inicio,
           resto -= min;
           if (resto <= 0) break;
         }
-        if (resto > 0) {
-          const novas = pegar(resto, b.revisoes.length === 0);
-          novas.forEach(u => { lidos[u.id] = d; });
-          b.unidades = novas.map(u => u.id);
-        }
+        if (resto > 0) preencher(b, resto, b.revisoes.length === 0, d);
       }
-      if (!b.topico) b.topico = indice.get(b.unidades[0] || b.revisoes[0]?.unidades[0])?.topico ?? null;
+      if (!b.topico) b.topico = indice.get(b.unidades[0] || b.releituras[0] || b.revisoes[0]?.unidades[0])?.topico ?? null;
       blocos.push(b);
     });
   }
-  return { blocos, lidos, ranking };
+  return { blocos, lidos, releituras, ranking };
 }
 
 // Tópicos que não começam (fora do plano) ou não terminam (parciais) até o início da F2.
