@@ -1,1 +1,322 @@
-[]
+[
+ {
+  "id": "LGPD-0001",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "A LGPD aplica-se ao tratamento de dados pessoais realizado por pessoa natural para fins exclusivamente particulares e não econômicos.",
+  "gabarito": "E",
+  "explicacao": "O art. 4º, I, exclui expressamente esse tratamento do âmbito de aplicação da lei.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 4º, I",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0002",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "Consideram-se coletados no território nacional os dados pessoais cujo titular nele se encontre no momento da coleta.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do critério do § 1º do art. 3º, que define a coleta no território nacional pela localização do titular no momento da coleta.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 3º, § 1º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0003",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "O tratamento de dados pessoais para fins exclusivos de segurança pública é vedado a pessoa de direito privado, sem qualquer exceção.",
+  "gabarito": "E",
+  "explicacao": "A vedação admite exceção: procedimentos sob tutela de pessoa jurídica de direito público, objeto de informe específico à autoridade nacional e sujeitos ao limite do § 4º.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 4º, § 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0004",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "A autodeterminação informativa figura entre os fundamentos da disciplina da proteção de dados pessoais.",
+  "gabarito": "C",
+  "explicacao": "O art. 2º lista os fundamentos; a autodeterminação informativa é o inciso II.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 2º, II",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0005",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "Segundo a LGPD, o princípio da adequação consiste na limitação do tratamento ao mínimo necessário para a realização de suas finalidades.",
+  "gabarito": "E",
+  "explicacao": "Essa é a definição do princípio da necessidade (inciso III). Adequação é a compatibilidade do tratamento com as finalidades informadas ao titular, de acordo com o contexto (inciso II).",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 6º, II e III",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0006",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "Operador é a pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais.",
+  "gabarito": "E",
+  "explicacao": "A definição é a de controlador (inciso VI). O operador realiza o tratamento em nome do controlador (inciso VII).",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 5º, VI e VII",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0007",
+  "tipo": "CE",
+  "topico": "LGPD-01",
+  "enunciado": "A LGPD não se aplica ao tratamento de dados pessoais realizado para fins exclusivamente acadêmicos, aplicando-se a essa hipótese, porém, os arts. 7º e 11 da própria lei.",
+  "gabarito": "C",
+  "explicacao": "A exclusão dos fins acadêmicos é parcial: a alínea b manda aplicar a essa hipótese os arts. 7º e 11.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 4º, II, b",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0008",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "É dispensado o consentimento para o tratamento de dados tornados manifestamente públicos pelo titular, resguardados os direitos do titular e os princípios da LGPD.",
+  "gabarito": "C",
+  "explicacao": "O § 4º do art. 7º dispensa o consentimento nesse caso, com a ressalva dos direitos do titular e dos princípios.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 7º, § 4º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0009",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "A hipótese de tratamento para a tutela da saúde pode ser invocada por qualquer agente que atue no setor econômico da saúde, ainda que o procedimento não seja realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+  "gabarito": "E",
+  "explicacao": "O inciso VIII restringe a hipótese: exclusivamente em procedimento realizado por profissionais de saúde, serviços de saúde ou autoridade sanitária.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 7º, VIII",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0010",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "O tratamento de dados pessoais pode fundamentar-se no legítimo interesse do controlador ou de terceiro, exceto quando prevalecerem direitos e liberdades fundamentais do titular que exijam a proteção dos dados.",
+  "gabarito": "C",
+  "explicacao": "Reprodução da hipótese do inciso IX, que contém a ressalva da prevalência dos direitos e liberdades fundamentais do titular.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 7º, IX",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0011",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "O controlador que obteve consentimento do titular pode compartilhar os dados com outros controladores com base nesse mesmo consentimento, sem necessidade de nova manifestação do titular.",
+  "gabarito": "E",
+  "explicacao": "Para comunicar ou compartilhar com outros controladores, exige-se consentimento específico para esse fim, salvo hipóteses legais de dispensa.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 7º, § 5º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0012",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "As autorizações genéricas para o tratamento de dados pessoais são nulas, pois o consentimento deve referir-se a finalidades determinadas.",
+  "gabarito": "C",
+  "explicacao": "O § 4º do art. 8º exige finalidades determinadas e declara nulas as autorizações genéricas.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 8º, § 4º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0013",
+  "tipo": "CE",
+  "topico": "LGPD-02",
+  "enunciado": "A dispensa da exigência de consentimento desobriga os agentes de tratamento das demais obrigações previstas na LGPD.",
+  "gabarito": "E",
+  "explicacao": "A dispensa do consentimento não afasta as demais obrigações, especialmente os princípios gerais e a garantia dos direitos do titular.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 7º, § 6º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0014",
+  "tipo": "CE",
+  "topico": "LGPD-03",
+  "enunciado": "Os dados anonimizados não são considerados dados pessoais para os fins da LGPD, salvo quando o processo de anonimização puder ser revertido com meios próprios ou com esforços razoáveis.",
+  "gabarito": "C",
+  "explicacao": "Regra do art. 12: o dado anonimizado sai do conceito de dado pessoal, exceto se a anonimização for reversível com esforços razoáveis.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 12, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0015",
+  "tipo": "CE",
+  "topico": "LGPD-03",
+  "enunciado": "O dado referente à filiação a sindicato, quando vinculado a uma pessoa natural, é dado pessoal sensível.",
+  "gabarito": "C",
+  "explicacao": "A filiação a sindicato integra o rol de dados pessoais sensíveis do art. 5º, II.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 5º, II",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0016",
+  "tipo": "CE",
+  "topico": "LGPD-04",
+  "enunciado": "O tratamento de dados pessoais de crianças deve ser realizado com consentimento específico e em destaque dado por ambos os pais.",
+  "gabarito": "E",
+  "explicacao": "Basta o consentimento de pelo menos um dos pais ou do responsável legal.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 14, § 1º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0017",
+  "tipo": "CE",
+  "topico": "LGPD-04",
+  "enunciado": "Dados de crianças coletados sem consentimento, quando necessários para contatar os pais, podem ser repassados a terceiros sempre que isso servir à proteção da criança.",
+  "gabarito": "E",
+  "explicacao": "Esses dados devem ser usados uma única vez, sem armazenamento, e em nenhum caso podem ser repassados a terceiro sem o consentimento do § 1º.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 14, § 3º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0018",
+  "tipo": "CE",
+  "topico": "LGPD-04",
+  "enunciado": "Os controladores não deverão condicionar a participação de crianças em jogos, aplicações de internet ou outras atividades ao fornecimento de informações pessoais além das estritamente necessárias à atividade.",
+  "gabarito": "C",
+  "explicacao": "Reprodução da vedação do § 4º do art. 14.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 14, § 4º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0019",
+  "tipo": "CE",
+  "topico": "LGPD-05",
+  "enunciado": "O término do tratamento de dados pessoais ocorre, entre outras hipóteses, por determinação da autoridade nacional, quando houver violação ao disposto na LGPD.",
+  "gabarito": "C",
+  "explicacao": "A determinação da autoridade nacional, diante de violação da lei, é uma das hipóteses de término do art. 15.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 15, IV",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0020",
+  "tipo": "CE",
+  "topico": "LGPD-05",
+  "enunciado": "Após o término do tratamento, admite-se a conservação dos dados para uso exclusivo do controlador, vedado o acesso por terceiro, desde que anonimizados os dados.",
+  "gabarito": "C",
+  "explicacao": "O inciso IV do art. 16 autoriza essa conservação, condicionada à anonimização e à vedação de acesso por terceiro.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 16, IV",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ }
+]
