@@ -1,0 +1,26 @@
+{
+  "instancia": "anpd",
+  "titulo": "Centro de Estudos ANPD",
+  "cargo": "Especialista em Regulação de Proteção de Dados",
+  "banca": "Cebraspe",
+  "oficial": false,
+  "fonte": "",
+  "data_prova": "2027-04-18",
+  "data_edital_prevista": "2026-12-18",
+  "especialidades": [],
+  "especialidade_escolhida": null,
+  "capacidade": { "min_dia_util": 120, "min_fim_semana": 240, "min_semana_nominal": 840 },
+  "formato_objetiva": { "tipo_item": "CE", "pontuacao": { "acerto": 1, "erro": -1, "branco": 0 } },
+  "formato_discursiva": { "linhas_max": null, "minutos": null },
+  "disciplinas": [
+    { "codigo": "LGPD", "nome": "Lei Geral de Proteção de Dados Pessoais", "bloco": "especificos", "peso": 3 },
+    { "codigo": "REG", "nome": "Regulamentos da ANPD", "bloco": "especificos", "peso": 2 },
+    { "codigo": "AGR", "nome": "Regulação e agências reguladoras", "bloco": "especificos", "peso": 2 },
+    { "codigo": "CF", "nome": "Direito Constitucional aplicado", "bloco": "basicos", "peso": 1 }
+  ],
+  "dominios_fonte_permitidos": [
+    { "host": "www.planalto.gov.br", "prefixo": "/" },
+    { "host": "www.gov.br", "prefixo": "/anpd/" },
+    { "host": "www.in.gov.br", "prefixo": "/" }
+  ]
+}
