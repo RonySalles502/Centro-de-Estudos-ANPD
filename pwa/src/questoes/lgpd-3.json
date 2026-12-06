@@ -1,0 +1,322 @@
+[
+ {
+  "id": "LGPD-0041",
+  "tipo": "CE",
+  "topico": "LGPD-10",
+  "enunciado": "O operador responde solidariamente pelos danos causados pelo tratamento quando descumprir as obrigações da legislação de proteção de dados ou não seguir as instruções lícitas do controlador, hipótese em que se equipara ao controlador.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do inciso I do § 1º do art. 42, ressalvadas as excludentes do art. 43.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 42, § 1º, I",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0042",
+  "tipo": "CE",
+  "topico": "LGPD-10",
+  "enunciado": "Os agentes de tratamento não serão responsabilizados se provarem que o dano decorreu de culpa exclusiva do titular dos dados ou de terceiro.",
+  "gabarito": "C",
+  "explicacao": "A culpa exclusiva do titular ou de terceiro é excludente de responsabilidade prevista no art. 43, III.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 43, III",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0043",
+  "tipo": "CE",
+  "topico": "LGPD-10",
+  "enunciado": "No processo civil, o juiz deverá inverter o ônus da prova em favor do titular dos dados sempre que este o requerer.",
+  "gabarito": "E",
+  "explicacao": "A inversão é faculdade do juiz (\"poderá\") e depende de verossimilhança da alegação, hipossuficiência para produzir prova ou excessiva onerosidade da prova para o titular.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 42, § 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0044",
+  "tipo": "CE",
+  "topico": "LGPD-10",
+  "enunciado": "Aquele que reparar o dano ao titular tem direito de regresso contra os demais responsáveis, na medida de sua participação no evento danoso.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do § 4º do art. 42.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 42, § 4º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0045",
+  "tipo": "CE",
+  "topico": "LGPD-10",
+  "enunciado": "Ainda que prove que realizou o tratamento sem violação à legislação de proteção de dados, o agente de tratamento responde pelo dano causado ao titular.",
+  "gabarito": "E",
+  "explicacao": "A prova de que não houve violação à legislação, embora realizado o tratamento, afasta a responsabilização.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 43, II",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0046",
+  "tipo": "CE",
+  "topico": "LGPD-11",
+  "enunciado": "As medidas de segurança, técnicas e administrativas, exigidas dos agentes de tratamento devem ser observadas desde a fase de concepção do produto ou do serviço até a sua execução.",
+  "gabarito": "C",
+  "explicacao": "O § 2º do art. 46 estende a exigência desde a concepção até a execução.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 46, § 2º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0047",
+  "tipo": "CE",
+  "topico": "LGPD-11",
+  "enunciado": "O controlador deve comunicar à autoridade nacional e ao titular a ocorrência de qualquer incidente de segurança, independentemente de risco ou dano aos titulares.",
+  "gabarito": "E",
+  "explicacao": "A comunicação é exigida para incidente que possa acarretar risco ou dano relevante aos titulares.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 48, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0048",
+  "tipo": "CE",
+  "topico": "LGPD-11",
+  "enunciado": "A obrigação de garantir a segurança da informação em relação aos dados pessoais cessa com o término do tratamento.",
+  "gabarito": "E",
+  "explicacao": "O dever de segurança persiste mesmo após o término do tratamento.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 47",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0049",
+  "tipo": "CE",
+  "topico": "LGPD-11",
+  "enunciado": "No juízo de gravidade de incidente de segurança, será avaliada eventual comprovação de que foram adotadas medidas técnicas que tornem os dados afetados ininteligíveis para terceiros não autorizados a acessá-los.",
+  "gabarito": "C",
+  "explicacao": "Reprodução do critério do § 3º do art. 48.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 48, § 3º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0050",
+  "tipo": "CE",
+  "topico": "LGPD-11",
+  "enunciado": "A comunicação de incidente de segurança deve mencionar, entre outros itens, os motivos da demora, caso a comunicação não tenha sido imediata.",
+  "gabarito": "C",
+  "explicacao": "O inciso V do § 1º do art. 48 exige a indicação dos motivos da demora.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 48, § 1º, V",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0051",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "A multa simples prevista na LGPD é de até 2% do faturamento da pessoa jurídica de direito privado, grupo ou conglomerado no Brasil no último exercício, excluídos os tributos, limitada, no total, a R$ 50 milhões por infração.",
+  "gabarito": "C",
+  "explicacao": "Reprodução dos parâmetros do inciso II do art. 52.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, II",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0052",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "A suspensão parcial do funcionamento do banco de dados a que se refere a infração pode durar até um ano, vedada a prorrogação.",
+  "gabarito": "E",
+  "explicacao": "O prazo máximo é de seis meses, prorrogável por igual período.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, X",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0053",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "As sanções de suspensão parcial do banco de dados, suspensão da atividade de tratamento e proibição de atividades relacionadas a tratamento somente serão aplicadas após já ter sido imposta ao menos uma das sanções dos incisos II a VI do art. 52 para o mesmo caso concreto.",
+  "gabarito": "C",
+  "explicacao": "O § 6º, I, condiciona as sanções dos incisos X, XI e XII à imposição prévia de ao menos uma das sanções dos incisos II a VI.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, § 6º, I",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0054",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "A multa simples prevista na LGPD pode ser aplicada às entidades e aos órgãos públicos.",
+  "gabarito": "E",
+  "explicacao": "O § 3º permite aplicar ao poder público apenas as sanções dos incisos I, IV, V, VI, X, XI e XII, o que exclui a multa simples (II) e a diária (III).",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, § 3º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0055",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "O produto da arrecadação das multas aplicadas pela ANPD é destinado ao Fundo de Defesa de Direitos Difusos.",
+  "gabarito": "C",
+  "explicacao": "O § 5º do art. 52 destina essas receitas ao fundo da Lei nº 7.347/1985 e da Lei nº 9.008/1995.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, § 5º",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0056",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "A condição econômica do infrator não pode ser considerada na aplicação das sanções administrativas da LGPD.",
+  "gabarito": "E",
+  "explicacao": "A condição econômica do infrator é critério expresso a ser considerado.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, § 1º, IV",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0057",
+  "tipo": "CE",
+  "topico": "LGPD-12",
+  "enunciado": "As sanções administrativas da LGPD serão aplicadas após procedimento administrativo que possibilite a oportunidade da ampla defesa, de forma gradativa, isolada ou cumulativa.",
+  "gabarito": "C",
+  "explicacao": "O § 1º do art. 52 exige procedimento com ampla defesa e admite aplicação gradativa, isolada ou cumulativa.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 52, § 1º, caput",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0058",
+  "tipo": "CE",
+  "topico": "LGPD-13",
+  "enunciado": "A Agência Nacional de Proteção de Dados (ANPD) é autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública.",
+  "gabarito": "C",
+  "explicacao": "Redação atual do art. 55-A, dada pela Lei nº 15.352/2026.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 55-A",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0059",
+  "tipo": "CE",
+  "topico": "LGPD-13",
+  "enunciado": "A ANPD é órgão integrante da Presidência da República, sem autonomia financeira.",
+  "gabarito": "E",
+  "explicacao": "A ANPD é autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública, dotada de autonomia funcional, técnica, decisória, administrativa e financeira.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 55-A",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ },
+ {
+  "id": "LGPD-0060",
+  "tipo": "CE",
+  "topico": "LGPD-13",
+  "enunciado": "A ANPD tem sede e foro no Distrito Federal e é regida, como agência, nos termos da Lei nº 13.848/2019.",
+  "gabarito": "C",
+  "explicacao": "O art. 55-A fixa sede e foro no Distrito Federal e remete à Lei nº 13.848/2019, a lei geral das agências reguladoras.",
+  "fundamento": {
+   "diploma": "Lei nº 13.709/2018",
+   "dispositivo": "art. 55-A",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  "origem": "autoral",
+  "situacao": "pendente",
+  "versao": 1
+ }
+]
