@@ -17,7 +17,10 @@ await p.click('#tabs button:text-is("Diagnóstico")'); await p.selectOption('#ma
 await p.reload(); await p.waitForFunction(() => window.__ANPD_READY__);
 await p.click('#tabs button:text-is("Diagnóstico")');
 ok('diagnóstico persiste após recarregar', (await p.$eval('#main select >> nth=0', s => s.value)) === '0');
-await p.click('#tabs button:text-is("Cronograma")'); ok('cronograma com blocos', (await p.$$('.agenda li')).length >= 10);
+await p.click('#tabs button:text-is("Cronograma")'); ok('cronograma com blocos', (await p.$$('.agenda > li')).length >= 2);
+await p.click('.unidades .linklike >> nth=0'); await p.waitForSelector('.leitor .artigo');
+ok('leitor abre com texto do artigo', (await p.$$('.leitor .disp')).length > 0);
+await p.click('.leitor-topo button'); ok('leitor volta ao cronograma', !!(await p.$('.agenda')));
 const temQ = await p.evaluate(() => fetch('./content/manifest.json').then(r => r.json()).then(m => fetch('./content/' + m.core.file)).then(r => r.json()).then(d => d.questoes.length));
 if (temQ) {
   await p.click('#tabs button:text-is("Questões")'); await p.click('text=Iniciar sessão'); await p.click('button:text-is("Certo")'); await p.waitForSelector('.fundamento');

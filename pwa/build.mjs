@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { validarConcurso, namespaces } from './src/js/config.js';
 import { validarPrograma, validarQuestoes, validarLeituras } from './src/js/content.js';
 
-export const APP_VERSION = '0.2.0';
+export const APP_VERSION = '0.3.0';
 const PROIBIDOS = [/dpern/i];
 const TEXTO = /\.(js|html|css|json|webmanifest|svg|txt)$|_headers$/;
 

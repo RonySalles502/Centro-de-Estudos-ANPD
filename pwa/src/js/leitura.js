@@ -31,7 +31,8 @@ export function expandirUnidades(programa, leituras, ritmoPalavrasMin) {
           id: `${n.id}:${a.art}`, topico: t.id, norma: n.id, sigla: n.sigla,
           rotulo: a.rotulo || rotuloArtigo(a.art), palavras: a.palavras,
           minutos: a.palavras / ritmoPalavrasMin,
-          url: a.ancora ? `${n.url}#${a.ancora}` : n.url, estimado: !!a.estimado
+          url: a.ancora ? `${n.url}#${a.ancora}` : n.url, estimado: !!a.estimado,
+          texto: a.texto || null, capturado: n.capturado_em || null, diploma: n.diploma
         });
       }
     }

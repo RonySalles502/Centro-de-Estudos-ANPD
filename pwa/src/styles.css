@@ -423,3 +423,18 @@ html[data-theme="dark"] { --paper: #0d1622; --paper-deep: #08101a; --surface: #1
 .agenda .sub { margin: .35rem 0 0 1.75rem; font-size: .85rem; color: var(--ink-soft); }
 .agenda .unidades li { border: 0 !important; background: none; padding: .1rem 0; border-radius: 0; }
 .agenda .unidades li.done, .agenda li.done .unidades li { text-decoration: none; }
+
+/* Leitor */
+.linklike { background: none; border: 0; padding: 0; font: inherit; font-weight: 600; color: var(--brass); text-decoration: underline; cursor: pointer; text-align: left; }
+.unidades .ext { text-decoration: none; font-size: .85rem; opacity: .7; }
+.leitor-topo { display: flex; gap: .8rem; align-items: center; padding: .4rem 0; }
+.artigo { border-top: 1px solid var(--line-soft); padding: .9rem 0 .4rem; }
+.artigo header { display: flex; justify-content: space-between; align-items: baseline; gap: .6rem; }
+.artigo h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+.artigo .oficial { font-size: .8rem; white-space: nowrap; }
+.disp { margin: .3rem 0; line-height: 1.6; font-size: 1.02rem; }
+.disp.par { margin-left: .6rem; }
+.disp.inc { margin-left: 1.2rem; }
+.disp.ali { margin-left: 2rem; }
+.disp.item { margin-left: 2.6rem; }
+.captura { font-size: .78rem; color: var(--ink-muted); margin-top: .5rem; }

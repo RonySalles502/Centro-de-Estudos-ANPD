@@ -22,14 +22,15 @@ export function semanaAtual(ctx, forcar = false) {
 }
 
 // Lista de artigos com link oficial e tempo estimado, agrupados por norma em sequência.
-export function listaUnidades(ctx, ids, fator = 1) {
+export function listaUnidades(ctx, ids, fator = 1, titulo = '') {
   const ul = el('ul', { class: 'unidades' });
   for (const id of ids) {
     const u = ctx.indice.get(id);
     if (!u) continue;
     ul.append(el('li', {},
-      el('a', { href: u.url, target: '_blank', rel: 'noopener noreferrer' }, `${u.sigla}, ${u.rotulo}`),
-      ` · ${u.estimado ? '≈' : ''}${fmtMin(u.minutos / fator)} min`,
+      el('button', { class: 'linklike', onclick: () => ctx.ler(ids, titulo, id) }, `${u.sigla}, ${u.rotulo}`),
+      ` · ${u.estimado ? '≈' : ''}${fmtMin(u.minutos / fator)} min `,
+      el('a', { class: 'ext', href: u.url, target: '_blank', rel: 'noopener noreferrer', title: 'Texto oficial', 'aria-label': `Texto oficial de ${u.sigla}, ${u.rotulo}` }, '↗'),
       u.estimado ? el('small', { class: 'muted' }, ' (tamanho estimado)') : null));
   }
   return ul;
@@ -40,15 +41,15 @@ export function conteudoBloco(ctx, b) {
   const partes = [];
   for (const r of b.revisoes || []) {
     partes.push(el('p', { class: 'sub' }, `${ROTULO_REVISAO[r.ordem][0].toUpperCase()}${ROTULO_REVISAO[r.ordem].slice(1)} — leitura de ${fmtBR(r.dataRef)}`));
-    partes.push(listaUnidades(ctx, r.unidades, fatores[r.ordem]));
+    partes.push(listaUnidades(ctx, r.unidades, fatores[r.ordem], `${ROTULO_REVISAO[r.ordem]} — ${fmtBR(r.dataRef)}`));
   }
   if ((b.unidades || []).length) {
     if (b.tipo === 'REVISAO') partes.push(el('p', { class: 'sub' }, b.revisoes?.length ? 'Lei seca (próximos artigos)' : 'Sem revisão vencida — lei seca (próximos artigos)'));
-    partes.push(listaUnidades(ctx, b.unidades));
+    partes.push(listaUnidades(ctx, b.unidades, 1, `${fmtBR(b.data)} — leitura`));
   }
   if ((b.releituras || []).length) {
     partes.push(el('p', { class: 'sub' }, `Segunda leitura (${ctx.dados.concurso.ritmo.fator_releitura}× mais rápida), por prioridade`));
-    partes.push(listaUnidades(ctx, b.releituras, ctx.dados.concurso.ritmo.fator_releitura));
+    partes.push(listaUnidades(ctx, b.releituras, ctx.dados.concurso.ritmo.fator_releitura, `${fmtBR(b.data)} — segunda leitura`));
   }
   if (b.tipo === 'QUESTOES') partes.push(el('p', { class: 'sub' }, b.topico ? nomeTopico(ctx, b.topico) : 'Sessão geral'));
   if (!partes.length) partes.push(el('p', { class: 'sub' }, 'Sem conteúdo pendente para este bloco.'));

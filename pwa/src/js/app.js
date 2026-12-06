@@ -12,6 +12,7 @@ import * as diagnostico from './ui/diagnostico.js';
 import * as cronograma from './ui/cronograma.js';
 import * as questoes from './ui/questoes.js';
 import * as dados from './ui/dados.js';
+import * as leitor from './ui/leitor.js';
 
 const ABAS = [['painel', 'Painel', painel], ['diagnostico', 'Diagnóstico', diagnostico], ['cronograma', 'Cronograma', cronograma], ['questoes', 'Questões', questoes], ['dados', 'Dados', dados]];
 
@@ -38,7 +39,8 @@ async function boot() {
       if (!await store.gravar(ctx.estado)) toast('Não foi possível salvar no navegador. Exporte um backup.', 6000);
       await store.snapshot(ctx.estado);
     },
-    ir(aba) { ctx.estado.ui.aba = aba; desenhar(ctx); }
+    ir(aba) { ctx.estado.ui.aba = aba; desenhar(ctx); },
+    ler(ids, titulo, foco) { ctx.leitura = { ids, titulo, foco, volta: ctx.estado.ui.aba === 'leitor' ? 'painel' : ctx.estado.ui.aba }; ctx.ir('leitor'); }
   };
   ctx.indice = indiceUnidades(ctx.unidades);
   document.documentElement.dataset.theme = ctx.estado.ui.tema;
@@ -55,7 +57,8 @@ function desenhar(ctx) {
   const tabs = $('#tabs'); tabs.replaceChildren();
   for (const [id, rotulo] of ABAS) tabs.append(el('button', { class: ctx.estado.ui.aba === id ? 'on' : '', 'aria-current': ctx.estado.ui.aba === id ? 'page' : null, onclick: () => ctx.ir(id) }, rotulo));
   const main = $('#main'); main.replaceChildren();
-  (ABAS.find(a => a[0] === ctx.estado.ui.aba) || ABAS[0])[2].render(ctx, main);
+  if (ctx.estado.ui.aba === 'leitor' && ctx.leitura) leitor.render(ctx, main);
+  else (ABAS.find(a => a[0] === ctx.estado.ui.aba) || ABAS[0])[2].render(ctx, main);
   main.focus({ preventScroll: true }); window.scrollTo(0, 0);
 }
 

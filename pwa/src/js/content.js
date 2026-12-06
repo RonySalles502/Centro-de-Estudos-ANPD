@@ -87,6 +87,7 @@ export function validarLeituras(leituras, concurso) {
       arts.add(a.art);
       if (!(Number.isInteger(a.palavras) && a.palavras > 0)) e.push(`${r}: palavras inválidas em ${a.art}`);
       if (a.ancora && !/^[a-z0-9]+$/.test(a.ancora)) e.push(`${r}: âncora inválida em ${a.art}`);
+      if (a.texto !== undefined && (!Array.isArray(a.texto) || !a.texto.length || !a.texto.every(x => typeof x === 'string' && x.trim()))) e.push(`${r}: texto inválido em ${a.art}`);
     }
   }
   return e;

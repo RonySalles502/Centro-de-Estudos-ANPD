@@ -441,8 +441,8 @@
    "leitura": [
     {
      "norma": "res19",
-     "de": "1",
-     "ate": "34"
+     "de": "R1",
+     "ate": "R34"
     },
     {
      "norma": "res32",
