@@ -1,0 +1,58 @@
+// pwa/src/js/content.js
+const ORIGENS_TOPICO = new Set(['pre_edital', 'edital']);
+const SITUACOES = new Set(['pendente', 'conferida', 'contestada']);
+const ID_QUESTAO = /^[A-Z]{2,5}-\d{4}$/;
+
+export function urlPermitida(url, dominios) {
+  let u;
+  try { u = new URL(url); } catch { return false; }
+  if (u.protocol !== 'https:') return false;
+  return (dominios || []).some(d => u.hostname === d.host && u.pathname.startsWith(d.prefixo));
+}
+
+export function validarPrograma(programa, concurso) {
+  const e = [];
+  const disciplinas = new Set((concurso.disciplinas || []).map(d => d.codigo));
+  const ids = new Set();
+  if (!programa || !Array.isArray(programa.topicos) || !programa.topicos.length) return ['programa: tópicos ausentes'];
+  for (const t of programa.topicos) {
+    const r = t.id || '(sem id)';
+    if (ids.has(t.id)) e.push(`${r}: id duplicado`);
+    ids.add(t.id);
+    if (!disciplinas.has(t.disciplina)) e.push(`${r}: disciplina inexistente`);
+    if (!t.texto) e.push(`${r}: texto ausente`);
+    if (!(t.peso > 0)) e.push(`${r}: peso inválido`);
+    if (!(t.incidencia >= 0 && t.incidencia <= 1)) e.push(`${r}: incidencia fora de 0..1`);
+    if (!(t.minutos_teoria > 0)) e.push(`${r}: minutos_teoria inválido`);
+    if (!ORIGENS_TOPICO.has(t.origem)) e.push(`${r}: origem inválida`);
+    if (!Array.isArray(t.normas) || !t.normas.length) e.push(`${r}: normas ausentes`);
+    for (const n of t.normas || []) {
+      if (!n.diploma || !n.dispositivos) e.push(`${r}: norma incompleta`);
+      if (!urlPermitida(n.url, concurso.dominios_fonte_permitidos)) e.push(`${r}: url de norma não permitida (${n.url})`);
+    }
+  }
+  return e;
+}
+
+export function validarQuestoes(questoes, programa, concurso) {
+  const e = [];
+  const topicos = new Set(programa.topicos.map(t => t.id));
+  const ids = new Set();
+  for (const q of questoes) {
+    const r = q.id || '(sem id)';
+    if (!ID_QUESTAO.test(q.id || '')) e.push(`${r}: id fora do padrão`);
+    if (ids.has(q.id)) e.push(`${r}: id duplicado`);
+    ids.add(q.id);
+    if (q.tipo !== 'CE') e.push(`${r}: tipo não suportado nesta versão`);
+    if (q.tipo === 'CE' && !['C', 'E'].includes(q.gabarito)) e.push(`${r}: gabarito inválido`);
+    if (!topicos.has(q.topico)) e.push(`${r}: tópico inexistente`);
+    if (!q.enunciado || !q.explicacao) e.push(`${r}: enunciado ou explicação ausente`);
+    const f = q.fundamento;
+    if (!f || !f.diploma || !f.dispositivo) e.push(`${r}: fundamento ausente ou incompleto`);
+    else if (!urlPermitida(f.url, concurso.dominios_fonte_permitidos)) e.push(`${r}: url do fundamento não permitida`);
+    if (q.origem !== 'autoral') e.push(`${r}: origem inválida para o pacote publicado`);
+    if (!SITUACOES.has(q.situacao)) e.push(`${r}: situacao inválida`);
+    if (!Number.isInteger(q.versao) || q.versao < 1) e.push(`${r}: versao inválida`);
+  }
+  return e;
+}
