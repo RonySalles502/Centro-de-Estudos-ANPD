@@ -1,0 +1,3 @@
+pwa/dist/
+node_modules/
+*.log

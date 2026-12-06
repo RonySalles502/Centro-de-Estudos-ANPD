@@ -1,0 +1,10 @@
+{
+  "name": "centro-de-estudos-anpd",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node pwa/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "e2e": "node pwa/e2e.mjs"
+  }
+}
