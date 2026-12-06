@@ -19,3 +19,19 @@ test('validarEstado completa campos ausentes', () => {
   const { incluidosManualmente, ...parcial } = novoEstado('anpd', '2026-12-06T00:00:00.000Z');
   assert.deepEqual(validarEstado(parcial, 'anpd').incluidosManualmente, []);
 });
+
+test('migra o esquema 1 preservando diagnóstico e respostas', () => {
+  const v1 = { schema: 1, instancia: 'anpd', criado: '2026-12-05T00:00:00.000Z', diag: { 'LGPD-01': { auto: 2 } }, respostas: [], conferencia: {},
+    estudo: { 'LGPD-01': { teoria: ['2026-12-05'] } }, revisoesFeitas: { 'LGPD-01': [0] }, incluidosManualmente: [], plano: { semana: 'x' }, execucao: {}, ui: { tema: 'light', aba: 'painel' } };
+  const s = validarEstado(v1, 'anpd');
+  assert.equal(s.schema, 2);
+  assert.deepEqual(s.diag, v1.diag);
+  assert.deepEqual(s.lidos, {});
+  assert.deepEqual(s.revisoesFeitas, {});
+  assert.equal(s.plano, null);
+  assert.ok(!('estudo' in s));
+});
+test('rejeita registro de leitura malformado', () => {
+  const s = novoEstado('anpd', '2026-12-06T00:00:00.000Z');
+  assert.throws(() => validarEstado({ ...s, lidos: { 'lgpd:1': 'ontem' } }, 'anpd'), /leitura/);
+});

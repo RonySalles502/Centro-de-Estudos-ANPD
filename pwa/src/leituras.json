@@ -1,0 +1,2148 @@
+[
+ {
+  "id": "cf",
+  "diploma": "Constituição Federal",
+  "sigla": "CF",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "5-LXXIX",
+    "rotulo": "art. 5º, LXXIX",
+    "palavras": 18,
+    "ancora": "art5lxxix"
+   },
+   {
+    "art": "21-XXVI",
+    "rotulo": "art. 21, XXVI",
+    "palavras": 14,
+    "ancora": "art21xxvi"
+   },
+   {
+    "art": "22-XXX",
+    "rotulo": "art. 22, XXX",
+    "palavras": 6,
+    "ancora": "art22xxx"
+   }
+  ]
+ },
+ {
+  "id": "lgpd",
+  "diploma": "Lei nº 13.709/2018",
+  "sigla": "LGPD",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 74,
+    "ancora": "art1"
+   },
+   {
+    "art": "2",
+    "palavras": 91,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 142,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 316,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 582,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 303,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 441,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 206,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 252,
+    "ancora": "art9"
+   },
+   {
+    "art": "10",
+    "palavras": 160,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 480,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 137,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 226,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 309,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 89,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 95,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 29,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 438,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 200,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 130,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 20,
+    "ancora": "art21"
+   },
+   {
+    "art": "22",
+    "palavras": 50,
+    "ancora": "art22"
+   },
+   {
+    "art": "23",
+    "palavras": 349,
+    "ancora": "art23"
+   },
+   {
+    "art": "24",
+    "palavras": 82,
+    "ancora": "art24"
+   },
+   {
+    "art": "25",
+    "palavras": 45,
+    "ancora": "art25"
+   },
+   {
+    "art": "26",
+    "palavras": 204,
+    "ancora": "art26"
+   },
+   {
+    "art": "27",
+    "palavras": 105,
+    "ancora": "art27"
+   },
+   {
+    "art": "28",
+    "palavras": 3,
+    "ancora": "art28"
+   },
+   {
+    "art": "29",
+    "palavras": 57,
+    "ancora": "art29"
+   },
+   {
+    "art": "30",
+    "palavras": 25,
+    "ancora": "art30"
+   },
+   {
+    "art": "31",
+    "palavras": 32,
+    "ancora": "art31"
+   },
+   {
+    "art": "32",
+    "palavras": 49,
+    "ancora": "art32"
+   },
+   {
+    "art": "33",
+    "palavras": 320,
+    "ancora": "art33"
+   },
+   {
+    "art": "34",
+    "palavras": 118,
+    "ancora": "art34"
+   },
+   {
+    "art": "35",
+    "palavras": 230,
+    "ancora": "art35"
+   },
+   {
+    "art": "36",
+    "palavras": 52,
+    "ancora": "art36"
+   },
+   {
+    "art": "37",
+    "palavras": 25,
+    "ancora": "art37"
+   },
+   {
+    "art": "38",
+    "palavras": 94,
+    "ancora": "art38"
+   },
+   {
+    "art": "39",
+    "palavras": 27,
+    "ancora": "art39"
+   },
+   {
+    "art": "40",
+    "palavras": 48,
+    "ancora": "art40"
+   },
+   {
+    "art": "41",
+    "palavras": 165,
+    "ancora": "art41"
+   },
+   {
+    "art": "42",
+    "palavras": 239,
+    "ancora": "art42"
+   },
+   {
+    "art": "43",
+    "palavras": 68,
+    "ancora": "art43"
+   },
+   {
+    "art": "44",
+    "palavras": 106,
+    "ancora": "art44"
+   },
+   {
+    "art": "45",
+    "palavras": 43,
+    "ancora": "art45"
+   },
+   {
+    "art": "46",
+    "palavras": 127,
+    "ancora": "art46"
+   },
+   {
+    "art": "47",
+    "palavras": 38,
+    "ancora": "art47"
+   },
+   {
+    "art": "48",
+    "palavras": 220,
+    "ancora": "art48"
+   },
+   {
+    "art": "49",
+    "palavras": 50,
+    "ancora": "art49"
+   },
+   {
+    "art": "50",
+    "palavras": 435,
+    "ancora": "art50"
+   },
+   {
+    "art": "51",
+    "palavras": 30,
+    "ancora": "art51"
+   },
+   {
+    "art": "52",
+    "palavras": 730,
+    "ancora": "art52"
+   },
+   {
+    "art": "53",
+    "palavras": 119,
+    "ancora": "art53"
+   },
+   {
+    "art": "54",
+    "palavras": 106,
+    "ancora": "art54"
+   },
+   {
+    "art": "55",
+    "palavras": 3,
+    "ancora": "art55"
+   },
+   {
+    "art": "55-A",
+    "palavras": 56,
+    "ancora": "art55a"
+   },
+   {
+    "art": "55-C",
+    "palavras": 50,
+    "ancora": "art55c"
+   },
+   {
+    "art": "55-D",
+    "palavras": 177,
+    "ancora": "art55d"
+   },
+   {
+    "art": "55-E",
+    "palavras": 97,
+    "ancora": "art55e"
+   },
+   {
+    "art": "55-F",
+    "palavras": 43,
+    "ancora": "art55f"
+   },
+   {
+    "art": "55-G",
+    "palavras": 60,
+    "ancora": "art55g"
+   },
+   {
+    "art": "55-H",
+    "palavras": 24,
+    "ancora": "art55h"
+   },
+   {
+    "art": "55-I",
+    "palavras": 26,
+    "ancora": "art55i"
+   },
+   {
+    "art": "55-J",
+    "palavras": 939,
+    "ancora": "art55j"
+   },
+   {
+    "art": "55-K",
+    "palavras": 83,
+    "ancora": "art55k"
+   },
+   {
+    "art": "55-L",
+    "palavras": 122,
+    "ancora": "art55l"
+   },
+   {
+    "art": "55-M",
+    "palavras": 34,
+    "ancora": "art55m"
+   },
+   {
+    "art": "56",
+    "palavras": 3,
+    "ancora": "art56"
+   },
+   {
+    "art": "58",
+    "palavras": 3,
+    "ancora": "art58"
+   },
+   {
+    "art": "58-A",
+    "palavras": 280,
+    "ancora": "art58a"
+   },
+   {
+    "art": "58-B",
+    "palavras": 109,
+    "ancora": "art58b"
+   },
+   {
+    "art": "59",
+    "palavras": 9,
+    "ancora": "art59"
+   },
+   {
+    "art": "60",
+    "palavras": 117,
+    "ancora": "art60"
+   },
+   {
+    "art": "61",
+    "palavras": 46,
+    "ancora": "art61"
+   },
+   {
+    "art": "62",
+    "palavras": 89,
+    "ancora": "art62"
+   },
+   {
+    "art": "63",
+    "palavras": 37,
+    "ancora": "art63"
+   },
+   {
+    "art": "64",
+    "palavras": 33,
+    "ancora": "art64"
+   },
+   {
+    "art": "65",
+    "palavras": 140,
+    "ancora": "art65"
+   }
+  ]
+ },
+ {
+  "id": "l13848",
+  "diploma": "Lei nº 13.848/2019",
+  "sigla": "Lei 13.848",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados; arts. 36 a 45 (alterações de outras leis) excluídos"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 133,
+    "ancora": "art1"
+   },
+   {
+    "art": "2",
+    "palavras": 164,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 272,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 35,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 28,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 225,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 80,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 234,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 355,
+    "ancora": "art9"
+   },
+   {
+    "art": "10",
+    "palavras": 211,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 39,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 73,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 51,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 21,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 298,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 55,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 119,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 162,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 133,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 29,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 87,
+    "ancora": "art21"
+   },
+   {
+    "art": "22",
+    "palavras": 226,
+    "ancora": "art22"
+   },
+   {
+    "art": "23",
+    "palavras": 234,
+    "ancora": "art23"
+   },
+   {
+    "art": "24",
+    "palavras": 39,
+    "ancora": "art24"
+   },
+   {
+    "art": "25",
+    "palavras": 42,
+    "ancora": "art25"
+   },
+   {
+    "art": "26",
+    "palavras": 145,
+    "ancora": "art26"
+   },
+   {
+    "art": "27",
+    "palavras": 38,
+    "ancora": "art27"
+   },
+   {
+    "art": "28",
+    "palavras": 75,
+    "ancora": "art28"
+   },
+   {
+    "art": "29",
+    "palavras": 145,
+    "ancora": "art29"
+   },
+   {
+    "art": "30",
+    "palavras": 84,
+    "ancora": "art30"
+   },
+   {
+    "art": "31",
+    "palavras": 147,
+    "ancora": "art31"
+   },
+   {
+    "art": "32",
+    "palavras": 147,
+    "ancora": "art32"
+   },
+   {
+    "art": "33",
+    "palavras": 73,
+    "ancora": "art33"
+   },
+   {
+    "art": "34",
+    "palavras": 306,
+    "ancora": "art34"
+   },
+   {
+    "art": "35",
+    "palavras": 82,
+    "ancora": "art35"
+   },
+   {
+    "art": "46",
+    "palavras": 3,
+    "ancora": "art46"
+   },
+   {
+    "art": "47",
+    "palavras": 69,
+    "ancora": "art47"
+   },
+   {
+    "art": "48",
+    "palavras": 41,
+    "ancora": "art48"
+   },
+   {
+    "art": "49",
+    "palavras": 31,
+    "ancora": "art49"
+   },
+   {
+    "art": "50",
+    "palavras": 249,
+    "ancora": "art50"
+   },
+   {
+    "art": "51",
+    "palavras": 21,
+    "ancora": "art51"
+   },
+   {
+    "art": "52",
+    "palavras": 190,
+    "ancora": "art52"
+   },
+   {
+    "art": "53",
+    "palavras": 53,
+    "ancora": "art53"
+   }
+  ]
+ },
+ {
+  "id": "l9784",
+  "diploma": "Lei nº 9.784/1999",
+  "sigla": "Lei 9.784",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 114,
+    "ancora": "art1"
+   },
+   {
+    "art": "2",
+    "palavras": 275,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 115,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 62,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 14,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 105,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 19,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 31,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 83,
+    "ancora": "art9"
+   },
+   {
+    "art": "10",
+    "palavras": 25,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 27,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 66,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 35,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 83,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 23,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 26,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 28,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 68,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 36,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 35,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 27,
+    "ancora": "art21"
+   },
+   {
+    "art": "22",
+    "palavras": 91,
+    "ancora": "art22"
+   },
+   {
+    "art": "23",
+    "palavras": 51,
+    "ancora": "art23"
+   },
+   {
+    "art": "24",
+    "palavras": 49,
+    "ancora": "art24"
+   },
+   {
+    "art": "25",
+    "palavras": 29,
+    "ancora": "art25"
+   },
+   {
+    "art": "26",
+    "palavras": 183,
+    "ancora": "art26"
+   },
+   {
+    "art": "27",
+    "palavras": 35,
+    "ancora": "art27"
+   },
+   {
+    "art": "28",
+    "palavras": 43,
+    "ancora": "art28"
+   },
+   {
+    "art": "29",
+    "palavras": 78,
+    "ancora": "art29"
+   },
+   {
+    "art": "30",
+    "palavras": 13,
+    "ancora": "art30"
+   },
+   {
+    "art": "31",
+    "palavras": 111,
+    "ancora": "art31"
+   },
+   {
+    "art": "32",
+    "palavras": 28,
+    "ancora": "art32"
+   },
+   {
+    "art": "33",
+    "palavras": 28,
+    "ancora": "art33"
+   },
+   {
+    "art": "34",
+    "palavras": 26,
+    "ancora": "art34"
+   },
+   {
+    "art": "35",
+    "palavras": 41,
+    "ancora": "art35"
+   },
+   {
+    "art": "36",
+    "palavras": 31,
+    "ancora": "art36"
+   },
+   {
+    "art": "37",
+    "palavras": 43,
+    "ancora": "art37"
+   },
+   {
+    "art": "38",
+    "palavras": 68,
+    "ancora": "art38"
+   },
+   {
+    "art": "39",
+    "palavras": 60,
+    "ancora": "art39"
+   },
+   {
+    "art": "40",
+    "palavras": 33,
+    "ancora": "art40"
+   },
+   {
+    "art": "41",
+    "palavras": 25,
+    "ancora": "art41"
+   },
+   {
+    "art": "42",
+    "palavras": 97,
+    "ancora": "art42"
+   },
+   {
+    "art": "43",
+    "palavras": 45,
+    "ancora": "art43"
+   },
+   {
+    "art": "44",
+    "palavras": 25,
+    "ancora": "art44"
+   },
+   {
+    "art": "45",
+    "palavras": 21,
+    "ancora": "art45"
+   },
+   {
+    "art": "46",
+    "palavras": 44,
+    "ancora": "art46"
+   },
+   {
+    "art": "47",
+    "palavras": 46,
+    "ancora": "art47"
+   },
+   {
+    "art": "48",
+    "palavras": 24,
+    "ancora": "art48"
+   },
+   {
+    "art": "49",
+    "palavras": 31,
+    "ancora": "art49"
+   },
+   {
+    "art": "49-A",
+    "palavras": 201,
+    "ancora": "art49a"
+   },
+   {
+    "art": "49-B",
+    "palavras": 48,
+    "ancora": "art49b"
+   },
+   {
+    "art": "49-C",
+    "palavras": 3,
+    "ancora": "art49c"
+   },
+   {
+    "art": "49-D",
+    "palavras": 17,
+    "ancora": "art49d"
+   },
+   {
+    "art": "49-E",
+    "palavras": 53,
+    "ancora": "art49e"
+   },
+   {
+    "art": "49-F",
+    "palavras": 46,
+    "ancora": "art49f"
+   },
+   {
+    "art": "49-G",
+    "palavras": 185,
+    "ancora": "art49g"
+   },
+   {
+    "art": "50",
+    "palavras": 194,
+    "ancora": "art50"
+   },
+   {
+    "art": "51",
+    "palavras": 64,
+    "ancora": "art51"
+   },
+   {
+    "art": "52",
+    "palavras": 35,
+    "ancora": "art52"
+   },
+   {
+    "art": "53",
+    "palavras": 28,
+    "ancora": "art53"
+   },
+   {
+    "art": "54",
+    "palavras": 71,
+    "ancora": "art54"
+   },
+   {
+    "art": "55",
+    "palavras": 38,
+    "ancora": "art55"
+   },
+   {
+    "art": "56",
+    "palavras": 105,
+    "ancora": "art56"
+   },
+   {
+    "art": "57",
+    "palavras": 16,
+    "ancora": "art57"
+   },
+   {
+    "art": "58",
+    "palavras": 60,
+    "ancora": "art58"
+   },
+   {
+    "art": "59",
+    "palavras": 75,
+    "ancora": "art59"
+   },
+   {
+    "art": "60",
+    "palavras": 28,
+    "ancora": "art60"
+   },
+   {
+    "art": "61",
+    "palavras": 46,
+    "ancora": "art61"
+   },
+   {
+    "art": "62",
+    "palavras": 26,
+    "ancora": "art62"
+   },
+   {
+    "art": "63",
+    "palavras": 77,
+    "ancora": "art63"
+   },
+   {
+    "art": "64",
+    "palavras": 56,
+    "ancora": "art64"
+   },
+   {
+    "art": "64-A",
+    "palavras": 33,
+    "ancora": "art64a"
+   },
+   {
+    "art": "64-B",
+    "palavras": 54,
+    "ancora": "art64b"
+   },
+   {
+    "art": "65",
+    "palavras": 51,
+    "ancora": "art65"
+   },
+   {
+    "art": "66",
+    "palavras": 105,
+    "ancora": "art66"
+   },
+   {
+    "art": "67",
+    "palavras": 19,
+    "ancora": "art67"
+   },
+   {
+    "art": "68",
+    "palavras": 34,
+    "ancora": "art68"
+   },
+   {
+    "art": "69",
+    "palavras": 19,
+    "ancora": "art69"
+   },
+   {
+    "art": "69-A",
+    "palavras": 169,
+    "ancora": "art69a"
+   },
+   {
+    "art": "70",
+    "palavras": 47,
+    "ancora": "art70"
+   }
+  ]
+ },
+ {
+  "id": "l15211",
+  "diploma": "Lei nº 15.211/2025 (ECA Digital)",
+  "sigla": "ECA Digital",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 156,
+    "ancora": "art1"
+   },
+   {
+    "art": "2",
+    "palavras": 683,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 166,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 144,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 243,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 327,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 215,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 197,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 166,
+    "ancora": "art9"
+   },
+   {
+    "art": "10",
+    "palavras": 48,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 72,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 264,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 29,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 100,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 43,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 200,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 514,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 179,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 101,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 32,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 123,
+    "ancora": "art21"
+   },
+   {
+    "art": "22",
+    "palavras": 47,
+    "ancora": "art22"
+   },
+   {
+    "art": "23",
+    "palavras": 41,
+    "ancora": "art23"
+   },
+   {
+    "art": "24",
+    "palavras": 344,
+    "ancora": "art24"
+   },
+   {
+    "art": "25",
+    "palavras": 34,
+    "ancora": "art25"
+   },
+   {
+    "art": "26",
+    "palavras": 64,
+    "ancora": "art26"
+   },
+   {
+    "art": "27",
+    "palavras": 230,
+    "ancora": "art27"
+   },
+   {
+    "art": "28",
+    "palavras": 78,
+    "ancora": "art28"
+   },
+   {
+    "art": "29",
+    "palavras": 202,
+    "ancora": "art29"
+   },
+   {
+    "art": "30",
+    "palavras": 113,
+    "ancora": "art30"
+   },
+   {
+    "art": "31",
+    "palavras": 308,
+    "ancora": "art31"
+   },
+   {
+    "art": "32",
+    "palavras": 42,
+    "ancora": "art32"
+   },
+   {
+    "art": "33",
+    "palavras": 273,
+    "ancora": "art33"
+   },
+   {
+    "art": "34",
+    "palavras": 167,
+    "ancora": "art34"
+   },
+   {
+    "art": "35",
+    "palavras": 496,
+    "ancora": "art35"
+   },
+   {
+    "art": "36-A",
+    "palavras": 63,
+    "ancora": "art36a"
+   },
+   {
+    "art": "37",
+    "palavras": 102,
+    "ancora": "art37"
+   },
+   {
+    "art": "38",
+    "palavras": 61,
+    "ancora": "art38"
+   },
+   {
+    "art": "39",
+    "palavras": 306,
+    "ancora": "art39"
+   },
+   {
+    "art": "40",
+    "palavras": 74,
+    "ancora": "art40"
+   },
+   {
+    "art": "41-A",
+    "palavras": 68,
+    "ancora": "art41a"
+   }
+  ]
+ },
+ {
+  "id": "l15352",
+  "diploma": "Lei nº 15.352/2026",
+  "sigla": "Lei 15.352",
+  "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15352.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados; art. 1º (alterações da LGPD) estudado no texto da própria LGPD"
+  },
+  "artigos": [
+   {
+    "art": "2",
+    "palavras": 275,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 24,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 40,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 48,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 188,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 24,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 38,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 113,
+    "ancora": "art9"
+   },
+   {
+    "art": "10",
+    "palavras": 45,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 45,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 73,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 36,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 80,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 60,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 39,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 66,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 46,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 39,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 15,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 10,
+    "ancora": "art21"
+   }
+  ]
+ },
+ {
+  "id": "l13874",
+  "diploma": "Lei nº 13.874/2019",
+  "sigla": "Lei 13.874",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "5",
+    "palavras": 130,
+    "ancora": "art5"
+   }
+  ]
+ },
+ {
+  "id": "d10411",
+  "diploma": "Decreto nº 10.411/2020",
+  "sigla": "Decreto 10.411",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10411.htm",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Planalto, texto compilado; contagem de palavras do texto vigente, excluídas notas de alteração e trechos tachados"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 165,
+    "ancora": "art1"
+   },
+   {
+    "art": "2",
+    "palavras": 340,
+    "ancora": "art2"
+   },
+   {
+    "art": "3",
+    "palavras": 151,
+    "ancora": "art3"
+   },
+   {
+    "art": "4",
+    "palavras": 316,
+    "ancora": "art4"
+   },
+   {
+    "art": "5",
+    "palavras": 31,
+    "ancora": "art5"
+   },
+   {
+    "art": "6",
+    "palavras": 395,
+    "ancora": "art6"
+   },
+   {
+    "art": "7",
+    "palavras": 115,
+    "ancora": "art7"
+   },
+   {
+    "art": "8",
+    "palavras": 41,
+    "ancora": "art8"
+   },
+   {
+    "art": "9",
+    "palavras": 484,
+    "ancora": "art9"
+   },
+   {
+    "art": "9-A",
+    "palavras": 86,
+    "ancora": "art9a"
+   },
+   {
+    "art": "10",
+    "palavras": 79,
+    "ancora": "art10"
+   },
+   {
+    "art": "11",
+    "palavras": 41,
+    "ancora": "art11"
+   },
+   {
+    "art": "12",
+    "palavras": 31,
+    "ancora": "art12"
+   },
+   {
+    "art": "13",
+    "palavras": 307,
+    "ancora": "art13"
+   },
+   {
+    "art": "14",
+    "palavras": 72,
+    "ancora": "art14"
+   },
+   {
+    "art": "15",
+    "palavras": 233,
+    "ancora": "art15"
+   },
+   {
+    "art": "16",
+    "palavras": 38,
+    "ancora": "art16"
+   },
+   {
+    "art": "17",
+    "palavras": 37,
+    "ancora": "art17"
+   },
+   {
+    "art": "18",
+    "palavras": 52,
+    "ancora": "art18"
+   },
+   {
+    "art": "19",
+    "palavras": 181,
+    "ancora": "art19"
+   },
+   {
+    "art": "20",
+    "palavras": 76,
+    "ancora": "art20"
+   },
+   {
+    "art": "21",
+    "palavras": 26,
+    "ancora": "art21"
+   },
+   {
+    "art": "22",
+    "palavras": 39,
+    "ancora": "art22"
+   },
+   {
+    "art": "23",
+    "palavras": 55,
+    "ancora": "art23"
+   },
+   {
+    "art": "24",
+    "palavras": 76,
+    "ancora": "art24"
+   }
+  ]
+ },
+ {
+  "id": "res1",
+  "diploma": "Resolução CD/ANPD nº 1/2021",
+  "sigla": "Res. 1/2021",
+  "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no1-2021",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Página da ANPD; contagem dos artigos do Regulamento anexo"
+  },
+  "artigos": [
+   {
+    "art": "R1",
+    "palavras": 91
+   },
+   {
+    "art": "R2",
+    "palavras": 77
+   },
+   {
+    "art": "R3",
+    "palavras": 31
+   },
+   {
+    "art": "R4",
+    "palavras": 205
+   },
+   {
+    "art": "R5",
+    "palavras": 361
+   },
+   {
+    "art": "R6",
+    "palavras": 45
+   },
+   {
+    "art": "R7",
+    "palavras": 24
+   },
+   {
+    "art": "R8",
+    "palavras": 119
+   },
+   {
+    "art": "R9",
+    "palavras": 15
+   },
+   {
+    "art": "R10",
+    "palavras": 97
+   },
+   {
+    "art": "R11",
+    "palavras": 57
+   },
+   {
+    "art": "R12",
+    "palavras": 215
+   },
+   {
+    "art": "R13",
+    "palavras": 98
+   },
+   {
+    "art": "R14",
+    "palavras": 65
+   },
+   {
+    "art": "R15",
+    "palavras": 197
+   },
+   {
+    "art": "R16",
+    "palavras": 100
+   },
+   {
+    "art": "R17",
+    "palavras": 196
+   },
+   {
+    "art": "R18",
+    "palavras": 116
+   },
+   {
+    "art": "R19",
+    "palavras": 36
+   },
+   {
+    "art": "R20",
+    "palavras": 136
+   },
+   {
+    "art": "R21",
+    "palavras": 31
+   },
+   {
+    "art": "R22",
+    "palavras": 98
+   },
+   {
+    "art": "R23",
+    "palavras": 61
+   },
+   {
+    "art": "R24",
+    "palavras": 13
+   },
+   {
+    "art": "R25",
+    "palavras": 204
+   },
+   {
+    "art": "R26",
+    "palavras": 68
+   },
+   {
+    "art": "R27",
+    "palavras": 34
+   },
+   {
+    "art": "R28",
+    "palavras": 17
+   },
+   {
+    "art": "R29",
+    "palavras": 169
+   },
+   {
+    "art": "R30",
+    "palavras": 29
+   },
+   {
+    "art": "R31",
+    "palavras": 20
+   },
+   {
+    "art": "R32",
+    "palavras": 191
+   },
+   {
+    "art": "R33",
+    "palavras": 63
+   },
+   {
+    "art": "R34",
+    "palavras": 24
+   },
+   {
+    "art": "R35",
+    "palavras": 183
+   },
+   {
+    "art": "R36",
+    "palavras": 128
+   },
+   {
+    "art": "R37",
+    "palavras": 73
+   },
+   {
+    "art": "R38",
+    "palavras": 15
+   },
+   {
+    "art": "R39",
+    "palavras": 147
+   },
+   {
+    "art": "R40",
+    "palavras": 56
+   },
+   {
+    "art": "R41",
+    "palavras": 35
+   },
+   {
+    "art": "R42",
+    "palavras": 91
+   },
+   {
+    "art": "R43",
+    "palavras": 74
+   },
+   {
+    "art": "R44",
+    "palavras": 16
+   },
+   {
+    "art": "R45",
+    "palavras": 21
+   },
+   {
+    "art": "R46",
+    "palavras": 51
+   },
+   {
+    "art": "R47",
+    "palavras": 37
+   },
+   {
+    "art": "R48",
+    "palavras": 138
+   },
+   {
+    "art": "R49",
+    "palavras": 102
+   },
+   {
+    "art": "R50",
+    "palavras": 44
+   },
+   {
+    "art": "R51",
+    "palavras": 18
+   },
+   {
+    "art": "R52",
+    "palavras": 115
+   },
+   {
+    "art": "R53",
+    "palavras": 32
+   },
+   {
+    "art": "R54",
+    "palavras": 71
+   },
+   {
+    "art": "R55",
+    "palavras": 206
+   },
+   {
+    "art": "R56",
+    "palavras": 71
+   },
+   {
+    "art": "R57",
+    "palavras": 40
+   },
+   {
+    "art": "R58",
+    "palavras": 69
+   },
+   {
+    "art": "R59",
+    "palavras": 36
+   },
+   {
+    "art": "R60",
+    "palavras": 33
+   },
+   {
+    "art": "R61",
+    "palavras": 76
+   },
+   {
+    "art": "R62",
+    "palavras": 202
+   },
+   {
+    "art": "R63",
+    "palavras": 18
+   },
+   {
+    "art": "R64",
+    "palavras": 27
+   },
+   {
+    "art": "R65",
+    "palavras": 102
+   },
+   {
+    "art": "R66",
+    "palavras": 17
+   },
+   {
+    "art": "R67",
+    "palavras": 119
+   },
+   {
+    "art": "R68",
+    "palavras": 34
+   },
+   {
+    "art": "R69",
+    "palavras": 163
+   },
+   {
+    "art": "R70",
+    "palavras": 15
+   },
+   {
+    "art": "R71",
+    "palavras": 21
+   }
+  ]
+ },
+ {
+  "id": "res2",
+  "diploma": "Resolução CD/ANPD nº 2/2022",
+  "sigla": "Res. 2/2022",
+  "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Página da ANPD; contagem dos artigos do Regulamento anexo"
+  },
+  "artigos": [
+   {
+    "art": "R1",
+    "palavras": 82
+   },
+   {
+    "art": "R2",
+    "palavras": 232
+   },
+   {
+    "art": "R3",
+    "palavras": 101
+   },
+   {
+    "art": "R4",
+    "palavras": 277
+   },
+   {
+    "art": "R5",
+    "palavras": 33
+   },
+   {
+    "art": "R6",
+    "palavras": 52
+   },
+   {
+    "art": "R7",
+    "palavras": 64
+   },
+   {
+    "art": "R8",
+    "palavras": 50
+   },
+   {
+    "art": "R9",
+    "palavras": 50
+   },
+   {
+    "art": "R10",
+    "palavras": 28
+   },
+   {
+    "art": "R11",
+    "palavras": 99
+   },
+   {
+    "art": "R12",
+    "palavras": 88
+   },
+   {
+    "art": "R13",
+    "palavras": 125
+   },
+   {
+    "art": "R14",
+    "palavras": 228
+   },
+   {
+    "art": "R15",
+    "palavras": 36
+   },
+   {
+    "art": "R16",
+    "palavras": 44
+   }
+  ]
+ },
+ {
+  "id": "res19",
+  "diploma": "Resolução CD/ANPD nº 19/2024",
+  "sigla": "Res. 19/2024",
+  "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "Página da ANPD; contagem do Regulamento (Anexo I); cláusulas-padrão do Anexo II excluídas da leitura"
+  },
+  "artigos": [
+   {
+    "art": "1",
+    "palavras": 222
+   },
+   {
+    "art": "2",
+    "palavras": 295
+   },
+   {
+    "art": "3",
+    "palavras": 319
+   },
+   {
+    "art": "4",
+    "palavras": 139
+   },
+   {
+    "art": "5",
+    "palavras": 18
+   },
+   {
+    "art": "6",
+    "palavras": 44
+   },
+   {
+    "art": "7",
+    "palavras": 144
+   },
+   {
+    "art": "8",
+    "palavras": 283
+   },
+   {
+    "art": "9",
+    "palavras": 191
+   },
+   {
+    "art": "10",
+    "palavras": 61
+   },
+   {
+    "art": "11",
+    "palavras": 280
+   },
+   {
+    "art": "12",
+    "palavras": 138
+   },
+   {
+    "art": "13",
+    "palavras": 160
+   },
+   {
+    "art": "14",
+    "palavras": 45
+   },
+   {
+    "art": "15",
+    "palavras": 92
+   },
+   {
+    "art": "16",
+    "palavras": 147
+   },
+   {
+    "art": "17",
+    "palavras": 214
+   },
+   {
+    "art": "18",
+    "palavras": 253
+   },
+   {
+    "art": "19",
+    "palavras": 157
+   },
+   {
+    "art": "20",
+    "palavras": 70
+   },
+   {
+    "art": "21",
+    "palavras": 120
+   },
+   {
+    "art": "22",
+    "palavras": 184
+   },
+   {
+    "art": "23",
+    "palavras": 40
+   },
+   {
+    "art": "24",
+    "palavras": 21
+   },
+   {
+    "art": "25",
+    "palavras": 61
+   },
+   {
+    "art": "26",
+    "palavras": 39
+   },
+   {
+    "art": "27",
+    "palavras": 384
+   },
+   {
+    "art": "28",
+    "palavras": 21
+   },
+   {
+    "art": "29",
+    "palavras": 102
+   },
+   {
+    "art": "30",
+    "palavras": 138
+   },
+   {
+    "art": "31",
+    "palavras": 78
+   },
+   {
+    "art": "32",
+    "palavras": 70
+   },
+   {
+    "art": "33",
+    "palavras": 73
+   },
+   {
+    "art": "34",
+    "palavras": 80
+   }
+  ]
+ },
+ {
+  "id": "res4",
+  "diploma": "Resolução CD/ANPD nº 4/2023",
+  "sigla": "Res. 4/2023",
+  "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "ESTIMATIVA: Diário Oficial indisponível em 06/12/2026; medir por artigo quando a página voltar"
+  },
+  "artigos": [
+   {
+    "art": "integral",
+    "rotulo": "texto integral (Regulamento de Dosimetria)",
+    "palavras": 4500,
+    "estimado": true
+   }
+  ]
+ },
+ {
+  "id": "res15",
+  "diploma": "Resolução CD/ANPD nº 15/2024",
+  "sigla": "Res. 15/2024",
+  "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "ESTIMATIVA: Diário Oficial indisponível em 06/12/2026; medir por artigo quando a página voltar"
+  },
+  "artigos": [
+   {
+    "art": "integral",
+    "rotulo": "texto integral (Regulamento de Comunicação de Incidente)",
+    "palavras": 3000,
+    "estimado": true
+   }
+  ]
+ },
+ {
+  "id": "res18",
+  "diploma": "Resolução CD/ANPD nº 18/2024",
+  "sigla": "Res. 18/2024",
+  "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "ESTIMATIVA: Diário Oficial indisponível em 06/12/2026; medir por artigo quando a página voltar"
+  },
+  "artigos": [
+   {
+    "art": "integral",
+    "rotulo": "texto integral (Regulamento do Encarregado)",
+    "palavras": 2200,
+    "estimado": true
+   }
+  ]
+ },
+ {
+  "id": "res32",
+  "diploma": "Resolução CD/ANPD nº 32/2026",
+  "sigla": "Res. 32/2026",
+  "url": "https://www.in.gov.br/web/dou/-/resolucao-n-32-de-26-de-janeiro-de-2026-683334547",
+  "medicao": {
+   "data": "2026-12-06",
+   "metodo": "ESTIMATIVA: Diário Oficial indisponível em 06/12/2026"
+  },
+  "artigos": [
+   {
+    "art": "integral",
+    "rotulo": "texto integral (adequação da União Europeia)",
+    "palavras": 300,
+    "estimado": true
+   }
+  ]
+ }
+]

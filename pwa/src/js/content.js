@@ -10,8 +10,10 @@ export function urlPermitida(url, dominios) {
   return (dominios || []).some(d => u.hostname === d.host && u.pathname.startsWith(d.prefixo));
 }
 
-export function validarPrograma(programa, concurso) {
+export function validarPrograma(programa, concurso, leituras = []) {
   const e = [];
+  const normas = new Map(leituras.map(n => [n.id, n]));
+  const usadas = new Set();
   const disciplinas = new Set((concurso.disciplinas || []).map(d => d.codigo));
   const ids = new Set();
   if (!programa || !Array.isArray(programa.topicos) || !programa.topicos.length) return ['programa: tópicos ausentes'];
@@ -23,7 +25,18 @@ export function validarPrograma(programa, concurso) {
     if (!t.texto) e.push(`${r}: texto ausente`);
     if (!(t.peso > 0)) e.push(`${r}: peso inválido`);
     if (!(t.incidencia >= 0 && t.incidencia <= 1)) e.push(`${r}: incidencia fora de 0..1`);
-    if (!(t.minutos_teoria > 0)) e.push(`${r}: minutos_teoria inválido`);
+    if (!Array.isArray(t.leitura) || !t.leitura.length) e.push(`${r}: leitura ausente`);
+    for (const f of t.leitura || []) {
+      const n = normas.get(f.norma);
+      if (!n) { e.push(`${r}: norma de leitura inexistente (${f.norma})`); continue; }
+      const i = n.artigos.findIndex(a => a.art === f.de), j = n.artigos.findIndex(a => a.art === f.ate);
+      if (i < 0 || j < i) { e.push(`${r}: faixa de leitura inválida (${f.norma} ${f.de}–${f.ate})`); continue; }
+      for (const a of n.artigos.slice(i, j + 1)) {
+        const k = `${n.id}:${a.art}`;
+        if (usadas.has(k)) e.push(`${r}: unidade ${k} já pertence a outro tópico`);
+        usadas.add(k);
+      }
+    }
     if (!ORIGENS_TOPICO.has(t.origem)) e.push(`${r}: origem inválida`);
     if (!Array.isArray(t.normas) || !t.normas.length) e.push(`${r}: normas ausentes`);
     for (const n of t.normas || []) {
@@ -53,6 +66,28 @@ export function validarQuestoes(questoes, programa, concurso) {
     if (q.origem !== 'autoral') e.push(`${r}: origem inválida para o pacote publicado`);
     if (!SITUACOES.has(q.situacao)) e.push(`${r}: situacao inválida`);
     if (!Number.isInteger(q.versao) || q.versao < 1) e.push(`${r}: versao inválida`);
+  }
+  return e;
+}
+
+export function validarLeituras(leituras, concurso) {
+  const e = [];
+  const ids = new Set();
+  if (!Array.isArray(leituras) || !leituras.length) return ['leituras: lista ausente'];
+  for (const n of leituras) {
+    const r = n.id || '(sem id)';
+    if (ids.has(n.id)) e.push(`${r}: id duplicado`);
+    ids.add(n.id);
+    if (!n.diploma || !n.sigla) e.push(`${r}: diploma ou sigla ausente`);
+    if (!urlPermitida(n.url, concurso.dominios_fonte_permitidos)) e.push(`${r}: url não permitida (${n.url})`);
+    if (!Array.isArray(n.artigos) || !n.artigos.length) { e.push(`${r}: artigos ausentes`); continue; }
+    const arts = new Set();
+    for (const a of n.artigos) {
+      if (!a.art || arts.has(a.art)) e.push(`${r}: artigo ausente ou repetido (${a.art})`);
+      arts.add(a.art);
+      if (!(Number.isInteger(a.palavras) && a.palavras > 0)) e.push(`${r}: palavras inválidas em ${a.art}`);
+      if (a.ancora && !/^[a-z0-9]+$/.test(a.ancora)) e.push(`${r}: âncora inválida em ${a.art}`);
+    }
   }
   return e;
 }

@@ -1,18 +1,19 @@
-// tests/review.test.js
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { revisoesVencidas } from '../pwa/src/js/review.js';
 
-test('gera revisões de 1, 7 e 30 dias a partir da primeira teoria', () => {
-  const estado = { estudo: { A: { teoria: ['2026-12-06'] } }, revisoesFeitas: {} };
-  assert.deepEqual(revisoesVencidas(estado, '2026-12-06'), []);
-  assert.deepEqual(revisoesVencidas(estado, '2026-12-13').map(r => [r.ordem, r.dataDevida]), [[0, '2026-12-07'], [1, '2026-12-13']]);
+test('cada dia de leitura gera revisões de 1, 7 e 30 dias do conjunto lido', () => {
+  const lidos = { 'lgpd:7': '2026-12-06', 'lgpd:8': '2026-12-06' };
+  assert.deepEqual(revisoesVencidas(lidos, {}, '2026-12-06'), []);
+  const r = revisoesVencidas(lidos, {}, '2026-12-13');
+  assert.deepEqual(r.map(x => [x.ordem, x.dataDevida]), [[0, '2026-12-07'], [1, '2026-12-13']]);
+  assert.deepEqual(r[0].unidades, ['lgpd:7', 'lgpd:8']);
 });
 test('revisão feita não reaparece e a ordem é estável', () => {
-  const estado = { estudo: { B: { teoria: ['2026-12-01'] }, A: { teoria: ['2026-12-01'] } }, revisoesFeitas: { A: [0] } };
-  const r = revisoesVencidas(estado, '2026-12-02');
-  assert.deepEqual(r.map(x => x.topico), ['B']);
+  const lidos = { 'a:1': '2026-12-01', 'b:1': '2026-12-02' };
+  const r = revisoesVencidas(lidos, { '2026-12-01': [0] }, '2026-12-03');
+  assert.deepEqual(r.map(x => [x.dataRef, x.ordem]), [['2026-12-02', 0]]);
 });
-test('tópico sem teoria não gera revisão', () => {
-  assert.deepEqual(revisoesVencidas({ estudo: { A: { teoria: [] } }, revisoesFeitas: {} }, '2027-01-01'), []);
+test('sem leitura não há revisão', () => {
+  assert.deepEqual(revisoesVencidas({}, {}, '2027-01-01'), []);
 });

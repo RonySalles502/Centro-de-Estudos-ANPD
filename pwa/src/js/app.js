@@ -6,6 +6,7 @@ import { abrir } from './store.js';
 import { el, $, toast, fmtBR } from './dom.js';
 import { hojeLocal, diasEntre } from './util.js';
 import { fase } from './planner.js';
+import { expandirUnidades, indiceUnidades } from './leitura.js';
 import * as painel from './ui/painel.js';
 import * as diagnostico from './ui/diagnostico.js';
 import * as cronograma from './ui/cronograma.js';
@@ -28,8 +29,10 @@ async function boot() {
   const bruto = await store.ler();
   const estado = bruto ? validarEstado(bruto, conteudo.concurso.instancia) : novoEstado(conteudo.concurso.instancia, new Date().toISOString());
   if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
-  const ctx = {
+  let ctx = null;
+  ctx = {
     dados: conteudo, estado, ns, appVersion: man.appVersion, store,
+    unidades: expandirUnidades(conteudo.programa, conteudo.leituras, conteudo.concurso.ritmo.palavras_por_minuto),
     async salvar() {
       ctx.estado.atualizado = new Date().toISOString();
       if (!await store.gravar(ctx.estado)) toast('Não foi possível salvar no navegador. Exporte um backup.', 6000);
@@ -37,6 +40,7 @@ async function boot() {
     },
     ir(aba) { ctx.estado.ui.aba = aba; desenhar(ctx); }
   };
+  ctx.indice = indiceUnidades(ctx.unidades);
   document.documentElement.dataset.theme = ctx.estado.ui.tema;
   $('#btnTheme').addEventListener('click', () => { ctx.estado.ui.tema = ctx.estado.ui.tema === 'dark' ? 'light' : 'dark'; document.documentElement.dataset.theme = ctx.estado.ui.tema; ctx.salvar(); });
   desenhar(ctx);
@@ -47,7 +51,7 @@ async function boot() {
 function desenhar(ctx) {
   const c = ctx.dados.concurso;
   $('#chipProva').textContent = `Prova ${c.oficial ? '' : 'prevista '}em ${fmtBR(c.data_prova)} · ${diasEntre(hojeLocal(), c.data_prova)} dias`;
-  $('#chipFase').textContent = `Fase ${fase(c)}${c.oficial ? '' : ' · pré-edital'}`;
+  $('#chipFase').textContent = `Fase ${fase(c, hojeLocal())}${c.oficial ? '' : ' · pré-edital'}`;
   const tabs = $('#tabs'); tabs.replaceChildren();
   for (const [id, rotulo] of ABAS) tabs.append(el('button', { class: ctx.estado.ui.aba === id ? 'on' : '', 'aria-current': ctx.estado.ui.aba === id ? 'page' : null, onclick: () => ctx.ir(id) }, rotulo));
   const main = $('#main'); main.replaceChildren();

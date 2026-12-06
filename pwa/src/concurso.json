@@ -71,5 +71,13 @@
       "host": "www.in.gov.br",
       "prefixo": "/"
     }
-  ]
+  ],
+  "ritmo": {
+    "palavras_por_minuto": 35,
+    "fatores_revisao": [
+      3,
+      4,
+      5
+    ]
+  }
 }

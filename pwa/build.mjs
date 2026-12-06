@@ -4,9 +4,9 @@ import { join, relative, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { validarConcurso, namespaces } from './src/js/config.js';
-import { validarPrograma, validarQuestoes } from './src/js/content.js';
+import { validarPrograma, validarQuestoes, validarLeituras } from './src/js/content.js';
 
-export const APP_VERSION = '0.1.0';
+export const APP_VERSION = '0.2.0';
 const PROIBIDOS = [/dpern/i];
 const TEXTO = /\.(js|html|css|json|webmanifest|svg|txt)$|_headers$/;
 
@@ -30,12 +30,14 @@ export async function build({ src, dist, appVersion = APP_VERSION }) {
   const ler = p => JSON.parse(readFileSync(join(src, p), 'utf8'));
   const concurso = ler('concurso.json');
   const programa = ler('program.json');
+  const leituras = ler('leituras.json');
   const dirQ = join(src, 'questoes');
   const questoes = readdirSync(dirQ).filter(n => n.endsWith('.json')).sort().flatMap(n => JSON.parse(readFileSync(join(dirQ, n), 'utf8')));
   const arquivos = listar(src).filter(p => TEXTO.test(p)).map(p => ({ nome: relative(src, p), texto: readFileSync(p, 'utf8') }));
   const erros = [
     ...validarConcurso(concurso),
-    ...(validarConcurso(concurso).length ? [] : validarPrograma(programa, concurso)),
+    ...(validarConcurso(concurso).length ? [] : validarLeituras(leituras, concurso)),
+    ...(validarConcurso(concurso).length ? [] : validarPrograma(programa, concurso, leituras)),
     ...(validarConcurso(concurso).length ? [] : validarQuestoes(questoes, programa, concurso)),
     ...varrerIsolamento(arquivos)
   ];
@@ -44,7 +46,7 @@ export async function build({ src, dist, appVersion = APP_VERSION }) {
   const ns = namespaces(concurso.instancia);
   rmSync(dist, { recursive: true, force: true });
   mkdirSync(join(dist, 'content'), { recursive: true });
-  const core = canonical({ concurso, programa, questoes });
+  const core = canonical({ concurso, programa, questoes, leituras });
   const sha = createHash('sha256').update(core).digest('hex');
   const coreFile = `core-${sha.slice(0, 12)}.json`;
   writeFileSync(join(dist, 'content', coreFile), core);
@@ -68,12 +70,12 @@ export async function build({ src, dist, appVersion = APP_VERSION }) {
   const publicados = listar(dist).filter(p => TEXTO.test(p)).map(p => ({ nome: relative(dist, p), texto: readFileSync(p, 'utf8') }));
   const vazamentos = varrerIsolamento(publicados);
   if (vazamentos.length) throw new Error(`Isolamento violado no pacote:\n- ${vazamentos.join('\n- ')}`);
-  return { coreFile, buildVersion, questoes: questoes.length, topicos: programa.topicos.length };
+  return { coreFile, buildVersion, questoes: questoes.length, topicos: programa.topicos.length, palavras: leituras.reduce((t, n) => t + n.artigos.reduce((u, a) => u + a.palavras, 0), 0) };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const here = dirname(fileURLToPath(import.meta.url));
   build({ src: join(here, 'src'), dist: join(here, 'dist') })
-    .then(r => console.log(`Build ${r.buildVersion}: ${r.topicos} tópicos, ${r.questoes} questões, ${r.coreFile}`))
+    .then(r => console.log(`Build ${r.buildVersion}: ${r.topicos} tópicos, ${r.questoes} questões, ${r.palavras} palavras de leitura, ${r.coreFile}`))
     .catch(e => { console.error(e.message); process.exit(1); });
 }

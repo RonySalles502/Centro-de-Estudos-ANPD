@@ -19,6 +19,9 @@ export function validarConcurso(c) {
   if (!['CE', 'ME'].includes(fo.tipo_item)) e.push('formato_objetiva.tipo_item inválido');
   const p = fo.pontuacao || {};
   if (![p.acerto, p.erro, p.branco].every(v => typeof v === 'number')) e.push('formato_objetiva.pontuacao incompleta');
+  const ri = c.ritmo || {};
+  if (!pos(ri.palavras_por_minuto)) e.push('ritmo.palavras_por_minuto inválido');
+  if (!Array.isArray(ri.fatores_revisao) || ri.fatores_revisao.length !== 3 || !ri.fatores_revisao.every(pos)) e.push('ritmo.fatores_revisao inválido');
   if (!Array.isArray(c.disciplinas) || !c.disciplinas.length) e.push('disciplinas ausentes');
   const vistos = new Set();
   for (const d of c.disciplinas || []) {

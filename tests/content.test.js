@@ -9,7 +9,7 @@ const concurso = {
   dominios_fonte_permitidos: [{ host: 'www.planalto.gov.br', prefixo: '/' }, { host: 'www.gov.br', prefixo: '/anpd/' }]
 };
 const URL_LGPD = 'https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm';
-const programa = { versao: 't', topicos: [{ id: 'LGPD-02', disciplina: 'LGPD', texto: 'Bases legais', peso: 1, incidencia: 0.9, minutos_teoria: 100, origem: 'pre_edital', normas: [{ diploma: 'Lei nº 13.709/2018', dispositivos: 'arts. 7º a 10', url: URL_LGPD }] }] };
+const programa = { versao: 't', topicos: [{ id: 'LGPD-02', disciplina: 'LGPD', texto: 'Bases legais', peso: 1, incidencia: 0.9, leitura: [{ norma: 'lgpd', de: '7', ate: '10' }], origem: 'pre_edital', normas: [{ diploma: 'Lei nº 13.709/2018', dispositivos: 'arts. 7º a 10', url: URL_LGPD }] }] };
 const q = () => ({ id: 'LGPD-0001', tipo: 'CE', topico: 'LGPD-02', enunciado: 'x', gabarito: 'C', explicacao: 'y',
   fundamento: { diploma: 'Lei nº 13.709/2018', dispositivo: 'art. 7º, I', url: URL_LGPD }, origem: 'autoral', situacao: 'pendente', versao: 1 });
 
@@ -21,10 +21,11 @@ test('urlPermitida exige https, host e prefixo', () => {
   assert.equal(urlPermitida('https://www.planalto.gov.br.evil.com/x', concurso.dominios_fonte_permitidos), false);
   assert.equal(urlPermitida('lixo', concurso.dominios_fonte_permitidos), false);
 });
+const leituras = [{ id: 'lgpd', artigos: ['7', '8', '9', '10'].map(art => ({ art, palavras: 100 })) }];
 test('programa válido passa e inválido acusa', () => {
-  assert.deepEqual(validarPrograma(programa, concurso), []);
+  assert.deepEqual(validarPrograma(programa, concurso, leituras), []);
   const p = structuredClone(programa); p.topicos.push({ ...p.topicos[0] }); p.topicos[0].disciplina = 'XX'; p.topicos[0].incidencia = 2;
-  const e = validarPrograma(p, concurso);
+  const e = validarPrograma(p, concurso, leituras);
   assert.ok(e.some(x => x.includes('duplicado')));
   assert.ok(e.some(x => x.includes('disciplina')));
   assert.ok(e.some(x => x.includes('incidencia')));

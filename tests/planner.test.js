@@ -1,66 +1,72 @@
-// tests/planner.test.js
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BLOCOS_F0, fase, triagem, gerarSemana } from '../pwa/src/js/planner.js';
+import { BLOCOS_F0, fase, simular, triagem, gerarSemana } from '../pwa/src/js/planner.js';
+import { expandirUnidades } from '../pwa/src/js/leitura.js';
 
-const concurso = { oficial: false, data_prova: '2027-04-18', capacidade: { min_semana_nominal: 840 }, disciplinas: [{ codigo: 'X', peso: 1 }] };
-const topico = (id, inc) => ({ id, disciplina: 'X', peso: 1, incidencia: inc, minutos_teoria: 100 });
-const vazio = () => ({ diag: {}, respostas: [], estudo: {}, revisoesFeitas: {}, incluidosManualmente: [] });
+const concurso = { oficial: false, data_prova: '2027-04-18', ritmo: { palavras_por_minuto: 10, fatores_revisao: [2, 4, 5] }, disciplinas: [{ codigo: 'X', peso: 1 }] };
+// Ritmo 10 palavras/min: palavras = minutos × 10.
+const leituras = [{ id: 'n', sigla: 'N', url: 'https://x/n.htm', artigos: [
+  { art: '1', palavras: 400 }, { art: '2', palavras: 500 }, { art: '3', palavras: 300 }, { art: '4', palavras: 200 },
+  { art: '5', palavras: 1500 }, { art: '6', palavras: 100 }] }];
+const programa = { topicos: [
+  { id: 'A', disciplina: 'X', peso: 1, incidencia: 1, leitura: [{ norma: 'n', de: '1', ate: '4' }] },
+  { id: 'B', disciplina: 'X', peso: 1, incidencia: 0.5, leitura: [{ norma: 'n', de: '5', ate: '6' }] }] };
+const unidades = expandirUnidades(programa, leituras, 10);
+const vazio = () => ({ diag: {}, respostas: [], lidos: {}, revisoesFeitas: {}, incluidosManualmente: [] });
 
 test('blocos F0 cabem na capacidade nominal', () => {
   const soma = l => l.reduce((s, b) => s + b.min, 0);
   assert.ok(soma(BLOCOS_F0.util) * 5 + soma(BLOCOS_F0.fimSemana) * 2 <= 840);
 });
-test('fase é F0 antes do edital', () => {
-  assert.equal(fase(concurso), 'F0');
-  assert.equal(fase({ ...concurso, oficial: true }), 'F1');
+test('fases por data', () => {
+  assert.equal(fase(concurso, '2026-12-07'), 'F0');
+  assert.equal(fase(concurso, '2027-03-07'), 'F2');
+  assert.equal(fase(concurso, '2027-04-11'), 'F3');
+  assert.equal(fase({ ...concurso, oficial: true }, '2026-12-07'), 'F1');
 });
-test('triagem corta explicitamente o que excede a capacidade de teoria', () => {
-  // de 2027-02-22 até 2027-03-07 (prova − 42) = 13 dias → 1 semana inteira → 200 min de teoria → 2 tópicos
-  const programa = { topicos: [topico('X-01', 1), topico('X-02', 0.9), topico('X-03', 0.5)] };
-  const ranking = [{ id: 'X-01', prioridade: 0.6 }, { id: 'X-02', prioridade: 0.5 }, { id: 'X-03', prioridade: 0.3 }];
-  const r = triagem({ ranking, programa, estado: vazio(), semanaInicio: '2027-02-22', dataProva: '2027-04-18' });
-  assert.deepEqual(r.fila, ['X-01', 'X-02']);
-  assert.deepEqual(r.foraDoPlano.map(x => x.id), ['X-03']);
-  assert.match(r.foraDoPlano[0].motivo, /capacidade/);
+test('teoria do fim de semana pega artigos inteiros em ordem até 100 min', () => {
+  // começa num sábado: 40 + 50 = 90 min (o art. 3, de 30 min, não cabe)
+  const s = simular({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, inicio: '2026-12-12', ate: '2026-12-12', topicosComQuestoes: new Set() });
+  const teoria = s.blocos.find(b => b.tipo === 'TEORIA');
+  assert.deepEqual(teoria.unidades, ['n:1', 'n:2']);
+  assert.deepEqual(Object.keys(s.lidos).sort(), ['n:1', 'n:2']);
 });
-test('inclusão manual entra na frente e desloca o último da fila', () => {
-  const programa = { topicos: [topico('X-01', 1), topico('X-02', 0.9), topico('X-03', 0.5)] };
-  const ranking = [{ id: 'X-01', prioridade: 0.6 }, { id: 'X-02', prioridade: 0.5 }, { id: 'X-03', prioridade: 0.3 }];
-  const estado = { ...vazio(), incluidosManualmente: ['X-03'] };
-  const r = triagem({ ranking, programa, estado, semanaInicio: '2027-02-22', dataProva: '2027-04-18' });
-  assert.deepEqual(r.fila, ['X-03', 'X-01']);
-  assert.deepEqual(r.foraDoPlano.map(x => x.id), ['X-02']);
+test('artigo maior que o bloco entra sozinho', () => {
+  const estado = { ...vazio(), lidos: { 'n:1': '2026-01-01', 'n:2': '2026-01-01', 'n:3': '2026-01-01', 'n:4': '2026-01-01' }, revisoesFeitas: { '2026-01-01': [0, 1, 2] } };
+  const s = simular({ concurso, programa, estado, unidadesPorTopico: unidades, inicio: '2026-12-12', ate: '2026-12-12', topicosComQuestoes: new Set() });
+  assert.deepEqual(s.blocos.find(b => b.tipo === 'TEORIA').unidades, ['n:5']);
 });
-test('tópico já estudado não ocupa fila nem corte', () => {
-  const programa = { topicos: [topico('X-01', 1)] };
-  const estado = { ...vazio(), estudo: { 'X-01': { teoria: ['2027-01-01'] } } };
-  const r = triagem({ ranking: [{ id: 'X-01', prioridade: 1 }], programa, estado, semanaInicio: '2027-02-22', dataProva: '2027-04-18' });
-  assert.deepEqual(r, { fila: [], foraDoPlano: [] });
+test('dia útil: revisão vencida primeiro, depois lei seca no tempo que sobra', () => {
+  // sábado lê n:1+n:2 (900 palavras); segunda vence a revisão de 1 dia? não: vence em domingo; segunda faz a de 1 dia (900/(10×2)=45 min) e sobra 5 min, onde nada cabe
+  const s = simular({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, inicio: '2026-12-12', ate: '2026-12-14', topicosComQuestoes: new Set() });
+  const seg = s.blocos.find(b => b.data === '2026-12-14' && b.tipo === 'REVISAO');
+  assert.deepEqual(seg.revisoes.map(r => [r.dataRef, r.ordem]), [['2026-12-12', 0]]);
+  assert.equal(Math.round(seg.revisoes[0].min), 45);
+  assert.deepEqual(seg.unidades, []);
 });
-test('gerarSemana distribui blocos por tipo de dia e respeita a ordem da fila', () => {
-  const programa = { topicos: [topico('X-01', 1), topico('X-02', 0.9), topico('X-03', 0.8)] };
-  const s = gerarSemana({ concurso, programa, estado: vazio(), semanaInicio: '2026-12-07', topicosComQuestoes: new Set(['X-01']) });
-  assert.equal(s.blocos.length, 5 * 2 + 2 * 2);
-  const teoria = s.blocos.filter(b => b.tipo === 'TEORIA');
-  assert.deepEqual(teoria.map(b => [b.data, b.topico]), [['2026-12-12', 'X-01'], ['2026-12-13', 'X-02']]);
-  assert.ok(s.blocos.filter(b => b.tipo === 'QUESTOES').every(b => b.topico === 'X-01'));
-  assert.ok(s.blocos.filter(b => b.tipo === 'REVISAO').every(b => b.topico === null));
+test('dia útil sem revisão vencida avança a lei seca', () => {
+  const s = simular({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, inicio: '2026-12-07', ate: '2026-12-07', topicosComQuestoes: new Set() });
+  const seg = s.blocos.find(b => b.tipo === 'REVISAO');
+  assert.deepEqual(seg.revisoes, []);
+  assert.deepEqual(seg.unidades, ['n:1']);
+});
+test('triagem: tópico não iniciado fica fora; iniciado e não concluído é parcial', () => {
+  const lidos = { 'n:1': 'x', 'n:2': 'x', 'n:3': 'x', 'n:4': 'x' };
+  const r = triagem({ programa, unidadesPorTopico: unidades, lidosSimulados: lidos, ranking: [{ id: 'A', prioridade: 1 }, { id: 'B', prioridade: 0.5 }] });
+  assert.deepEqual(r.foraDoPlano.map(f => f.id), ['B']);
+  const r2 = triagem({ programa, unidadesPorTopico: unidades, lidosSimulados: { 'n:5': 'x' }, ranking: [] });
+  assert.deepEqual(r2.parciais, [{ id: 'B', percentual: 50 }]);
+});
+test('inclusão manual coloca o tópico no início da fila', () => {
+  const estado = { ...vazio(), incluidosManualmente: ['B'] };
+  const s = simular({ concurso, programa, estado, unidadesPorTopico: unidades, inicio: '2026-12-12', ate: '2026-12-12', topicosComQuestoes: new Set() });
+  assert.deepEqual(s.blocos.find(b => b.tipo === 'TEORIA').unidades, ['n:5']);
+});
+test('gerarSemana: só dias a partir de hoje, ids únicos e recusa fase não implementada', () => {
+  const s = gerarSemana({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, semanaInicio: '2026-11-30', hoje: '2026-12-05', topicosComQuestoes: new Set(['A']) });
+  assert.ok(s.blocos.every(b => b.data >= '2026-12-05' && b.data <= '2026-12-06'));
+  assert.equal(s.blocos.length, 4);
+  assert.ok(s.blocos.filter(b => b.tipo === 'QUESTOES').every(b => b.topico === 'A'));
   assert.equal(new Set(s.blocos.map(b => b.id)).size, s.blocos.length);
-});
-test('gerarSemana insere no máximo uma revisão automática por dia', () => {
-  const programa = { topicos: [topico('X-01', 1), topico('X-02', 1)] };
-  const estado = { ...vazio(), estudo: { 'X-01': { teoria: ['2026-11-30'] }, 'X-02': { teoria: ['2026-11-30'] } } };
-  const s = gerarSemana({ concurso, programa, estado, semanaInicio: '2026-12-07', topicosComQuestoes: new Set() });
-  const seg = s.blocos.filter(b => b.data === '2026-12-07' && b.tipo === 'REVISAO');
-  assert.equal(seg.length, 1);
-  assert.deepEqual(seg[0].revisao, { topico: 'X-01', ordem: 0 });
-  const ter = s.blocos.find(b => b.data === '2026-12-08' && b.tipo === 'REVISAO');
-  assert.deepEqual(ter.revisao, { topico: 'X-02', ordem: 0 });
-});
-test('gerarSemana não planeja depois da prova e recusa fase não implementada', () => {
-  const programa = { topicos: [topico('X-01', 1)] };
-  const s = gerarSemana({ concurso: { ...concurso, data_prova: '2026-12-08' }, programa, estado: vazio(), semanaInicio: '2026-12-07', topicosComQuestoes: new Set() });
-  assert.ok(s.blocos.every(b => b.data <= '2026-12-08'));
-  assert.throws(() => gerarSemana({ concurso: { ...concurso, oficial: true }, programa, estado: vazio(), semanaInicio: '2026-12-07', topicosComQuestoes: new Set() }), /F1/);
+  assert.throws(() => gerarSemana({ concurso, programa, estado: vazio(), unidadesPorTopico: unidades, semanaInicio: '2027-03-08', topicosComQuestoes: new Set() }), /F2/);
 });

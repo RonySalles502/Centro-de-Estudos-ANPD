@@ -1,5 +1,5 @@
 {
- "versao": "pre-edital-1",
+ "versao": "pre-edital-2",
  "topicos": [
   {
    "id": "CF-01",
@@ -7,13 +7,19 @@
    "texto": "Proteção de dados pessoais como direito fundamental e competências da União",
    "peso": 1,
    "incidencia": 0.7,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Constituição Federal",
      "dispositivos": "art. 5º, LXXIX; art. 21, XXVI; art. 22, XXX (EC nº 115/2022)",
      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "cf",
+     "de": "5-LXXIX",
+     "ate": "22-XXX"
     }
    ]
   },
@@ -23,13 +29,19 @@
    "texto": "Disposições preliminares: objeto, aplicação, exceções, fundamentos, conceitos e princípios",
    "peso": 1,
    "incidencia": 0.95,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 1º a 6º",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "1",
+     "ate": "6"
     }
    ]
   },
@@ -39,13 +51,19 @@
    "texto": "Requisitos e bases legais do tratamento de dados pessoais",
    "peso": 1,
    "incidencia": 0.95,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 7º a 10",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "7",
+     "ate": "10"
     }
    ]
   },
@@ -55,13 +73,19 @@
    "texto": "Dados pessoais sensíveis e dados anonimizados",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 11 a 13",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "11",
+     "ate": "13"
     }
    ]
   },
@@ -71,13 +95,19 @@
    "texto": "Tratamento de dados pessoais de crianças e de adolescentes",
    "peso": 1,
    "incidencia": 0.7,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "art. 14",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "14",
+     "ate": "14"
     }
    ]
   },
@@ -87,13 +117,19 @@
    "texto": "Término do tratamento de dados",
    "peso": 1,
    "incidencia": 0.6,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 15 e 16",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "15",
+     "ate": "16"
     }
    ]
   },
@@ -103,13 +139,19 @@
    "texto": "Direitos do titular",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 17 a 22",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "17",
+     "ate": "22"
     }
    ]
   },
@@ -119,13 +161,19 @@
    "texto": "Tratamento de dados pessoais pelo poder público: regras e responsabilidade",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 23 a 32",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "23",
+     "ate": "32"
     }
    ]
   },
@@ -135,13 +183,19 @@
    "texto": "Transferência internacional de dados",
    "peso": 1,
    "incidencia": 0.8,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 33 a 36",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "33",
+     "ate": "36"
     }
    ]
   },
@@ -151,13 +205,19 @@
    "texto": "Controlador, operador e encarregado",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 37 a 41",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "37",
+     "ate": "41"
     }
    ]
   },
@@ -167,13 +227,19 @@
    "texto": "Responsabilidade e ressarcimento de danos",
    "peso": 1,
    "incidencia": 0.8,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 42 a 45",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "42",
+     "ate": "45"
     }
    ]
   },
@@ -183,13 +249,19 @@
    "texto": "Segurança e sigilo de dados; boas práticas e governança",
    "peso": 1,
    "incidencia": 0.85,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 46 a 51",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "46",
+     "ate": "51"
     }
    ]
   },
@@ -199,13 +271,19 @@
    "texto": "Fiscalização e sanções administrativas",
    "peso": 1,
    "incidencia": 0.95,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 52 a 54",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "52",
+     "ate": "54"
     }
    ]
   },
@@ -215,13 +293,19 @@
    "texto": "Agência Nacional de Proteção de Dados (ANPD) e Conselho Nacional de Proteção de Dados Pessoais e da Privacidade",
    "peso": 1,
    "incidencia": 0.95,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.709/2018 (LGPD)",
      "dispositivos": "arts. 55-A a 58-B (Capítulo IX)",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "lgpd",
+     "de": "55",
+     "ate": "58-B"
     }
    ]
   },
@@ -231,13 +315,19 @@
    "texto": "Processo de fiscalização e processo administrativo sancionador",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Resolução CD/ANPD nº 1, de 28/10/2021",
      "dispositivos": "Regulamento anexo",
      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no1-2021"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "res1",
+     "de": "R1",
+     "ate": "R71"
     }
    ]
   },
@@ -247,13 +337,19 @@
    "texto": "Dosimetria e aplicação de sanções administrativas",
    "peso": 1,
    "incidencia": 0.85,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Resolução CD/ANPD nº 4, de 24/02/2023",
      "dispositivos": "Regulamento anexo",
      "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-4-de-24-de-fevereiro-de-2023-466146077"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "res4",
+     "de": "integral",
+     "ate": "integral"
     }
    ]
   },
@@ -263,13 +359,19 @@
    "texto": "Comunicação de incidente de segurança",
    "peso": 1,
    "incidencia": 0.8,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Resolução CD/ANPD nº 15, de 24/04/2024",
      "dispositivos": "Regulamento anexo",
      "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-15-de-24-de-abril-de-2024-556243024"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "res15",
+     "de": "integral",
+     "ate": "integral"
     }
    ]
   },
@@ -279,13 +381,19 @@
    "texto": "Aplicação da LGPD a agentes de tratamento de pequeno porte",
    "peso": 1,
    "incidencia": 0.6,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Resolução CD/ANPD nº 2, de 27/01/2022",
      "dispositivos": "Regulamento anexo",
      "url": "https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-2-de-27-de-janeiro-de-2022"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "res2",
+     "de": "R1",
+     "ate": "R16"
     }
    ]
   },
@@ -295,13 +403,19 @@
    "texto": "Atuação do encarregado pelo tratamento de dados pessoais",
    "peso": 1,
    "incidencia": 0.7,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Resolução CD/ANPD nº 18, de 16/07/2024",
      "dispositivos": "Regulamento anexo",
      "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "res18",
+     "de": "integral",
+     "ate": "integral"
     }
    ]
   },
@@ -311,7 +425,6 @@
    "texto": "Transferência internacional: mecanismos, cláusulas-padrão e decisões de adequação",
    "peso": 1,
    "incidencia": 0.75,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
@@ -324,6 +437,18 @@
      "dispositivos": "adequação da União Europeia",
      "url": "https://www.in.gov.br/web/dou/-/resolucao-n-32-de-26-de-janeiro-de-2026-683334547"
     }
+   ],
+   "leitura": [
+    {
+     "norma": "res19",
+     "de": "1",
+     "ate": "34"
+    },
+    {
+     "norma": "res32",
+     "de": "integral",
+     "ate": "integral"
+    }
    ]
   },
   {
@@ -332,13 +457,19 @@
    "texto": "Estatuto Digital da Criança e do Adolescente: deveres dos fornecedores, aferição de idade, supervisão parental e sanções",
    "peso": 1,
    "incidencia": 0.85,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 15.211/2025 (ECA Digital)",
      "dispositivos": "arts. 1º a 41-A",
      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2025/Lei/L15211.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "l15211",
+     "de": "1",
+     "ate": "41-A"
     }
    ]
   },
@@ -348,13 +479,19 @@
    "texto": "Lei geral das agências reguladoras",
    "peso": 1,
    "incidencia": 0.9,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 13.848/2019",
      "dispositivos": "integral; art. 2º, XII (ANPD)",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "l13848",
+     "de": "1",
+     "ate": "53"
     }
    ]
   },
@@ -364,7 +501,6 @@
    "texto": "Análise de impacto regulatório",
    "peso": 1,
    "incidencia": 0.75,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
@@ -382,6 +518,18 @@
      "dispositivos": "art. 6º",
      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
     }
+   ],
+   "leitura": [
+    {
+     "norma": "l13874",
+     "de": "5",
+     "ate": "5"
+    },
+    {
+     "norma": "d10411",
+     "de": "1",
+     "ate": "24"
+    }
    ]
   },
   {
@@ -390,13 +538,19 @@
    "texto": "Processo administrativo federal",
    "peso": 1,
    "incidencia": 0.8,
-   "minutos_teoria": 200,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 9.784/1999",
      "dispositivos": "arts. 1º a 70",
      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "l9784",
+     "de": "1",
+     "ate": "70"
     }
    ]
   },
@@ -406,13 +560,19 @@
    "texto": "Transformação da ANPD em agência reguladora e carreira de Regulação e Fiscalização de Proteção de Dados",
    "peso": 1,
    "incidencia": 0.85,
-   "minutos_teoria": 100,
    "origem": "pre_edital",
    "normas": [
     {
      "diploma": "Lei nº 15.352/2026",
      "dispositivos": "arts. 1º a 21",
      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Lei/L15352.htm"
+    }
+   ],
+   "leitura": [
+    {
+     "norma": "l15352",
+     "de": "2",
+     "ate": "21"
     }
    ]
   }

@@ -9,7 +9,8 @@ Este repositório não compartilha código, build nem armazenamento com o `centr
 ## Conteúdo atual (pré-edital)
 
 - `pwa/src/concurso.json`: cargo, banca, data prevista da prova, capacidade semanal, formato certo/errado e pesos provisórios (`oficial: false`).
-- `pwa/src/program.json`: 25 tópicos do núcleo pré-edital, com normas e links oficiais.
+- `pwa/src/program.json`: 25 tópicos do núcleo pré-edital, cada um ligado a uma faixa de artigos.
+- `pwa/src/leituras.json`: normas divididas por artigo, com contagem de palavras e âncora do link oficial, medidas nas páginas oficiais. As Resoluções CD/ANPD nº 4/2023, 15/2024, 18/2024 e 32/2026 estão com tamanho estimado e sem divisão por artigo, porque o Diário Oficial estava indisponível na medição.
 - `pwa/src/questoes/`: 60 questões certo/errado de LGPD, todas em situação `pendente`.
 - `docs/conferencia/`: registro do trecho oficial que sustenta cada tópico e cada gabarito.
 
@@ -31,7 +32,7 @@ npm run e2e               # teste de fumaça no navegador (exige Playwright inst
 ## Uso diário
 
 - **Diagnóstico:** avalie cada tópico de 0 a 3. A partir de 20 questões respondidas num tópico, o desempenho passa a predominar sobre a autoavaliação.
-- **Cronograma:** dias úteis com questões e revisão (cerca de 100 min); fins de semana com teoria nova e questões (cerca de 150 min). O que não cabe até o início da fase final aparece em "Fora do plano"; incluir um tópico manualmente desloca o último da fila.
+- **Cronograma:** cada bloco lista os artigos do dia, com link para o texto oficial e o tempo estimado de cada um. O tempo vem do número de palavras do artigo, a 35 palavras por minuto (ajustável em `concurso.json`, campo `ritmo`). Fins de semana: teoria (100 min) e questões (50 min). Dias úteis: questões (50 min) e revisão e lei seca (50 min), em que primeiro entram as revisões de 1, 7 e 30 dias (lidas 3, 4 e 5 vezes mais rápido) e, no tempo que sobra, os próximos artigos. Marcar um bloco como feito registra a leitura daqueles artigos naquela data. O que não começa até a fase final aparece em "Fora do plano".
 - **Questões:** responda certo, errado ou em branco e marque a confiança. Em questão pendente, confira o fundamento e marque "confere" ou "contestar". Contestadas saem do seu banco; a lista pode ser copiada na aba Dados para correção.
 - **Backup:** os dados ficam só no navegador. Exporte uma cópia pela aba Dados pelo menos uma vez por semana. Limpar os dados do navegador, usar modo privado ou mudar o endereço do site apaga o progresso.
 
