@@ -438,3 +438,19 @@ html[data-theme="dark"] { --paper: #0d1622; --paper-deep: #08101a; --surface: #1
 .disp.ali { margin-left: 2rem; }
 .disp.item { margin-left: 2.6rem; }
 .captura { font-size: .78rem; color: var(--ink-muted); margin-top: .5rem; }
+
+/* Grifos e anotações */
+mark.c-conceito { background: #fde68a; color: inherit; }
+mark.c-prazo { background: #bbf7d0; color: inherit; }
+mark.c-pegadinha { background: #fbcfe8; color: inherit; }
+html[data-theme="dark"] mark.c-conceito { background: #854d0e; }
+html[data-theme="dark"] mark.c-prazo { background: #166534; }
+html[data-theme="dark"] mark.c-pegadinha { background: #9d174d; }
+.legenda { font-size: .85rem; }
+.marca-barra { position: fixed; left: 50%; transform: translateX(-50%); bottom: max(12px, env(safe-area-inset-bottom)); z-index: 50; display: flex; gap: .35rem; flex-wrap: nowrap; justify-content: center; white-space: nowrap; background: var(--surface-raised, #fff); border: 1px solid var(--line); border-radius: 12px; padding: .5rem; box-shadow: 0 8px 24px rgba(0,0,0,.18); max-width: calc(100vw - 24px); }
+.marca-barra[hidden] { display: none; }
+.grifo-conceito { background: #fde68a !important; color: #1f2937 !important; }
+.grifo-prazo { background: #bbf7d0 !important; color: #1f2937 !important; }
+.grifo-pegadinha { background: #fbcfe8 !important; color: #1f2937 !important; }
+.artigo-acoes { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0 .2rem; }
+.artigo-acoes .nota { flex-basis: 100%; width: 100%; font: inherit; font-size: .95rem; }

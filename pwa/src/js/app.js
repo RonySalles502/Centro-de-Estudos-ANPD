@@ -57,8 +57,9 @@ function desenhar(ctx) {
   const tabs = $('#tabs'); tabs.replaceChildren();
   for (const [id, rotulo] of ABAS) tabs.append(el('button', { class: ctx.estado.ui.aba === id ? 'on' : '', 'aria-current': ctx.estado.ui.aba === id ? 'page' : null, onclick: () => ctx.ir(id) }, rotulo));
   const main = $('#main'); main.replaceChildren();
-  if (ctx.estado.ui.aba === 'leitor' && ctx.leitura) leitor.render(ctx, main);
-  else (ABAS.find(a => a[0] === ctx.estado.ui.aba) || ABAS[0])[2].render(ctx, main);
+  if (ctx.estado.ui.aba === 'leitor' && ctx.leitura) { leitor.render(ctx, main); return; }
+  leitor.desligar();
+  (ABAS.find(a => a[0] === ctx.estado.ui.aba) || ABAS[0])[2].render(ctx, main);
   main.focus({ preventScroll: true }); window.scrollTo(0, 0);
 }
 

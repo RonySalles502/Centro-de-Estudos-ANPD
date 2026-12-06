@@ -9,6 +9,17 @@ async function baixar(ctx, sufixo = '') {
   const a = el('a', { href: URL.createObjectURL(new Blob([JSON.stringify(env)], { type: 'application/json' })), download: `${ctx.ns.backupFormato}-${hojeLocal()}${sufixo}.json` });
   document.body.append(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 400);
 }
+function secaoDuvidas(ctx) {
+  const notas = Object.entries(ctx.estado.notas).map(([id, n]) => ({ u: ctx.indice.get(id), id, ...n })).filter(x => x.u);
+  const duvidas = notas.filter(n => n.duvida);
+  const grifos = Object.values(ctx.estado.marcas).reduce((s, l) => s + l.length, 0);
+  const texto = duvidas.map(n => `${n.u.sigla}, ${n.u.rotulo}${n.texto ? ` — ${n.texto}` : ''}`).join('\n');
+  return el('section', { class: 'card' }, el('h3', {}, 'Dúvidas e anotações'),
+    el('p', {}, `${grifos} grifo(s), ${notas.filter(n => n.texto).length} anotação(ões), ${duvidas.length} dúvida(s).`),
+    duvidas.length ? el('ul', {}, duvidas.map(n => el('li', {}, el('button', { class: 'linklike', onclick: () => ctx.ler([n.id], 'Dúvida', n.id) }, `${n.u.sigla}, ${n.u.rotulo}`), n.texto ? ` — ${n.texto}` : ''))) : null,
+    duvidas.length ? el('button', { class: 'btn sm', onclick: () => navigator.clipboard.writeText(texto).then(() => toast('Lista de dúvidas copiada.')) }, 'Copiar dúvidas para tirar no chat') : null);
+}
+
 export function render(ctx, main) {
   const input = el('input', { type: 'file', accept: 'application/json', onchange: async e => {
     try {
@@ -28,6 +39,7 @@ export function render(ctx, main) {
       el('p', { class: 'section-lead' }, 'Seus dados ficam só neste navegador. Exporte uma cópia pelo menos uma vez por semana.'),
       el('button', { class: 'btn', onclick: () => baixar(ctx) }, 'Baixar cópia de segurança'), el('label', { class: 'btn ghost' }, 'Restaurar de arquivo', input)),
     el('section', { class: 'card' }, el('h3', {}, 'Cópias locais automáticas'), snaps),
+    secaoDuvidas(ctx),
     el('section', { class: 'card' }, el('h3', {}, 'Questões contestadas'),
       contestadas.length ? el('p', {}, contestadas.join(', ')) : el('p', {}, 'Nenhuma.'),
       contestadas.length ? el('button', { class: 'btn sm', onclick: () => navigator.clipboard.writeText(contestadas.join('\n')).then(() => toast('Lista copiada.')) }, 'Copiar lista para correção') : null),

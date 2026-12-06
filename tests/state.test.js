@@ -35,3 +35,10 @@ test('rejeita registro de leitura malformado', () => {
   const s = novoEstado('anpd', '2026-12-06T00:00:00.000Z');
   assert.throws(() => validarEstado({ ...s, lidos: { 'lgpd:1': 'ontem' } }, 'anpd'), /leitura/);
 });
+test('grifos e anotações válidos passam; malformados são recusados', () => {
+  const s = novoEstado('anpd', '2026-12-06T00:00:00.000Z');
+  const ok = { ...s, marcas: { 'lgpd:7': [{ p: 1, ini: 0, fim: 4, cor: 'conceito', h: 'abc' }] }, notas: { 'lgpd:7': { texto: 'ver art. 11', duvida: true, em: 'x' } } };
+  assert.deepEqual(validarEstado(ok, 'anpd').marcas, ok.marcas);
+  assert.throws(() => validarEstado({ ...s, marcas: { x: [{ p: 0, ini: 3, fim: 1, cor: 'conceito', h: 'a' }] } }, 'anpd'), /grifo/);
+  assert.throws(() => validarEstado({ ...s, notas: { x: { texto: 1, duvida: false } } }, 'anpd'), /anotação/);
+});
